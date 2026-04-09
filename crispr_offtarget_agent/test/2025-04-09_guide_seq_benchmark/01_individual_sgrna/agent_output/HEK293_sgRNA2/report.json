@@ -1,0 +1,50 @@
+{
+  "sgRNA": "GAACACAAAGCATAGACTGCNGG",
+  "total_sites": 3,
+  "high_risk_count": 0,
+  "medium_risk_count": 2,
+  "low_risk_count": 1,
+  "top_hits": [
+    {
+      "chrom": "chr5",
+      "start": 87240596,
+      "end": 87240619,
+      "name": "HEK293_sgRNA2_chr5_87240613_1670",
+      "mismatch_count": 0,
+      "strand": "+",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.64,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.4
+      }
+    },
+    {
+      "chrom": "chr4",
+      "start": 90522166,
+      "end": 90522189,
+      "name": "HEK293_sgRNA2_chr4_90522183_99",
+      "mismatch_count": 2,
+      "strand": "+",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.5067,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.2667
+      }
+    }
+  ],
+  "summary_text": "============================================================\nCRISPR Off-Target Risk Assessment Report\n============================================================\n\nsgRNA Sequence: GAACACAAAGCATAGACTGCNGG\nTotal Off-Target Sites Analyzed: 3\n\nRisk Distribution:\n  High Risk:   0 sites\n  Medium Risk: 2 sites\n  Low Risk:    1 sites\n\n------------------------------------------------------------\nTop High-Risk Off-Target Sites:\n------------------------------------------------------------\n\n1. HEK293_sgRNA2_chr5_87240613_1670\n   Location: chr5:87240596-87240619\n   Gene: N/A | Region: promoter\n   Risk Score: 0.640\n\n2. HEK293_sgRNA2_chr4_90522183_99\n   Location: chr4:90522166-90522189\n   Gene: N/A | Region: promoter\n   Risk Score: 0.507\n\n------------------------------------------------------------\nScoring Method:\n  Risk = 0.4 * Region + 0.35 * Gene + 0.25 * Pathway\n  Region priority: exon > promoter > intron > intergenic\n------------------------------------------------------------"
+}

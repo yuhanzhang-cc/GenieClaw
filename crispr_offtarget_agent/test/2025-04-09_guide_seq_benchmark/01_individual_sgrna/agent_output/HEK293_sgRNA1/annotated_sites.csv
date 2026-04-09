@@ -1,0 +1,11 @@
+chrom,start,end,name,mismatch_count,strand,region_type,gene_name,gene_id,distance_to_gene
+chr1,201992423,201992446,HEK293_sgRNA1_chr1_201992440_781,2,+,promoter,,,-1
+chr10,123094929,123094952,HEK293_sgRNA1_chr10_123094946_265,3,+,promoter,,,-1
+chr13,31633471,31633494,HEK293_sgRNA1_chr13_31633478_4,4,-,promoter,,,-1
+chr19,10362655,10362678,HEK293_sgRNA1_chr19_10362662_13,5,-,promoter,,,-1
+chr22,43689582,43689605,HEK293_sgRNA1_chr22_43689599_3,3,+,promoter,,,-1
+chr22,47970507,47970530,HEK293_sgRNA1_chr22_47970524_6,3,+,promoter,,,-1
+chr8,21121517,21121540,HEK293_sgRNA1_chr8_21121524_116,3,-,promoter,,,-1
+chr8,48879609,48879632,HEK293_sgRNA1_chr8_48879626_7,4,+,promoter,,,-1
+chr9,110103687,110103710,HEK293_sgRNA1_chr9_110103704_1975,0,+,promoter,,,-1
+chr9,129621070,129621093,HEK293_sgRNA1_chr9_129621087_37,3,+,promoter,,,-1

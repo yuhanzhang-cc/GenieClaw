@@ -1,0 +1,10 @@
+chrom,start,end,name,mismatch_count,strand,region_type,gene_name,gene_id,distance_to_gene,total_score,risk_level,score_components_region,score_components_gene,score_components_pathway,score_components_mismatch
+chr11,22647331,22647354,FANCF_chr11_22647338_4816,0,-,promoter,,,-1,0.64,medium,0.24,0.0,0.0,0.4
+chr18,8707521,8707544,FANCF_chr18_8707527_2099,2,-,promoter,,,-1,0.5067,medium,0.24,0.0,0.0,0.2667
+chr10,37953182,37953205,FANCF_chr10_37953199_77,3,+,promoter,,,-1,0.44,medium,0.24,0.0,0.0,0.2
+chr10,43410013,43410036,FANCF_chr10_43410031_524,3,+,promoter,,,-1,0.44,medium,0.24,0.0,0.0,0.2
+chr10,73463118,73463141,FANCF_chr10_73463136_78,3,+,promoter,,,-1,0.44,medium,0.24,0.0,0.0,0.2
+chr16,49671018,49671041,FANCF_chr16_49671025_4,3,-,promoter,,,-1,0.44,medium,0.24,0.0,0.0,0.2
+chr17,78923960,78923983,FANCF_chr17_78923978_150,4,+,promoter,,,-1,0.3733,low,0.24,0.0,0.0,0.1333
+chr6,143382079,143382102,FANCF_chr6_143382085_101,4,-,promoter,,,-1,0.3733,low,0.24,0.0,0.0,0.1333
+chrX,86355162,86355185,FANCF_chrX_86355179_125,4,+,promoter,,,-1,0.3733,low,0.24,0.0,0.0,0.1333

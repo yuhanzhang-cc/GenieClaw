@@ -1,0 +1,46 @@
+============================================================
+CRISPR Off-Target Risk Assessment Report
+============================================================
+
+sgRNA Sequence: GGAATCCCTTCTGCAGCACCNGG
+Total Off-Target Sites Analyzed: 9
+
+Risk Distribution:
+  High Risk:   0 sites
+  Medium Risk: 6 sites
+  Low Risk:    3 sites
+
+------------------------------------------------------------
+Top High-Risk Off-Target Sites:
+------------------------------------------------------------
+
+1. FANCF_chr11_22647338_4816
+   Location: chr11:22647331-22647354
+   Gene: N/A | Region: promoter
+   Risk Score: 0.640
+
+2. FANCF_chr18_8707527_2099
+   Location: chr18:8707521-8707544
+   Gene: N/A | Region: promoter
+   Risk Score: 0.507
+
+3. FANCF_chr10_37953199_77
+   Location: chr10:37953182-37953205
+   Gene: N/A | Region: promoter
+   Risk Score: 0.440
+
+4. FANCF_chr10_43410031_524
+   Location: chr10:43410013-43410036
+   Gene: N/A | Region: promoter
+   Risk Score: 0.440
+
+5. FANCF_chr10_73463136_78
+   Location: chr10:73463118-73463141
+   Gene: N/A | Region: promoter
+   Risk Score: 0.440
+
+------------------------------------------------------------
+Scoring Method:
+  Risk = 0.4 * Region + 0.35 * Gene + 0.25 * Pathway
+  Region priority: exon > promoter > intron > intergenic
+------------------------------------------------------------

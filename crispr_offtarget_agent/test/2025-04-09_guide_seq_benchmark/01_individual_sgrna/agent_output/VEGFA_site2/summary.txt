@@ -1,0 +1,46 @@
+============================================================
+CRISPR Off-Target Risk Assessment Report
+============================================================
+
+sgRNA Sequence: GACCCCCTCCACCCCGCCTCNGG
+Total Off-Target Sites Analyzed: 152
+
+Risk Distribution:
+  High Risk:   0 sites
+  Medium Risk: 19 sites
+  Low Risk:    133 sites
+
+------------------------------------------------------------
+Top High-Risk Off-Target Sites:
+------------------------------------------------------------
+
+1. VEGFA_site2_chr6_43738562_540
+   Location: chr6:43738555-43738578
+   Gene: N/A | Region: promoter
+   Risk Score: 0.640
+
+2. VEGFA_site2_chr11_31817483_483
+   Location: chr11:31817476-31817499
+   Gene: N/A | Region: promoter
+   Risk Score: 0.507
+
+3. VEGFA_site2_chr15_33286107_391
+   Location: chr15:33286100-33286123
+   Gene: N/A | Region: promoter
+   Risk Score: 0.507
+
+4. VEGFA_site2_chr1_875337_135
+   Location: chr1:875320-875343
+   Gene: N/A | Region: promoter
+   Risk Score: 0.440
+
+5. VEGFA_site2_chr11_13948370_246
+   Location: chr11:13948353-13948376
+   Gene: N/A | Region: promoter
+   Risk Score: 0.440
+
+------------------------------------------------------------
+Scoring Method:
+  Risk = 0.4 * Region + 0.35 * Gene + 0.25 * Pathway
+  Region priority: exon > promoter > intron > intergenic
+------------------------------------------------------------

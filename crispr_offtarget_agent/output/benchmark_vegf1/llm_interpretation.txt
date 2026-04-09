@@ -1,0 +1,16 @@
+[MOCK LLM RESPONSE]
+
+Based on the provided off-target analysis data, here is a summary:
+
+CRISPR Off-Target Risk Analysis for sgRNA: GGGTGGGGGGAGTTTGCTCCNGG
+
+Total high-risk sites identified: 0
+
+Top off-target sites by risk score:
+
+Please provide:
+1. A concise summary of the overall off-target risk profile
+2. Key concerns based on the high-risk sites identified
+3. Recommendations for experimental validation...
+
+[This is a mock response. Configure OPENAI_API_KEY for real LLM generation.]

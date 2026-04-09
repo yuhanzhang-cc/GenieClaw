@@ -1,0 +1,110 @@
+{
+  "sgRNA": "GAGTGAGTGTGTGCGTGNGG",
+  "total_sites": 16,
+  "high_risk_count": 0,
+  "medium_risk_count": 14,
+  "low_risk_count": 2,
+  "top_hits": [
+    {
+      "chrom": "chr6",
+      "start": 43737456,
+      "end": 43737476,
+      "name": "tru_VEGFA_site3_chr6_43737470_3140",
+      "mismatch_count": 0,
+      "strand": "+",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.64,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.4
+      }
+    },
+    {
+      "chrom": "chr10",
+      "start": 98760581,
+      "end": 98760601,
+      "name": "tru_VEGFA_site3_chr10_98760588_319",
+      "mismatch_count": 1,
+      "strand": "-",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.5733,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.3333
+      }
+    },
+    {
+      "chrom": "chr10",
+      "start": 105307458,
+      "end": 105307478,
+      "name": "tru_VEGFA_site3_chr10_105307472_183",
+      "mismatch_count": 1,
+      "strand": "+",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.5733,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.3333
+      }
+    },
+    {
+      "chrom": "chr14",
+      "start": 65569152,
+      "end": 65569172,
+      "name": "tru_VEGFA_site3_chr14_65569159_2698",
+      "mismatch_count": 1,
+      "strand": "-",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.5733,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.3333
+      }
+    },
+    {
+      "chrom": "chr16",
+      "start": 80016316,
+      "end": 80016336,
+      "name": "tru_VEGFA_site3_chr16_80016330_50",
+      "mismatch_count": 1,
+      "strand": "+",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.5733,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.3333
+      }
+    }
+  ],
+  "summary_text": "============================================================\nCRISPR Off-Target Risk Assessment Report\n============================================================\n\nsgRNA Sequence: GAGTGAGTGTGTGCGTGNGG\nTotal Off-Target Sites Analyzed: 16\n\nRisk Distribution:\n  High Risk:   0 sites\n  Medium Risk: 14 sites\n  Low Risk:    2 sites\n\n------------------------------------------------------------\nTop High-Risk Off-Target Sites:\n------------------------------------------------------------\n\n1. tru_VEGFA_site3_chr6_43737470_3140\n   Location: chr6:43737456-43737476\n   Gene: N/A | Region: promoter\n   Risk Score: 0.640\n\n2. tru_VEGFA_site3_chr10_98760588_319\n   Location: chr10:98760581-98760601\n   Gene: N/A | Region: promoter\n   Risk Score: 0.573\n\n3. tru_VEGFA_site3_chr10_105307472_183\n   Location: chr10:105307458-105307478\n   Gene: N/A | Region: promoter\n   Risk Score: 0.573\n\n4. tru_VEGFA_site3_chr14_65569159_2698\n   Location: chr14:65569152-65569172\n   Gene: N/A | Region: promoter\n   Risk Score: 0.573\n\n5. tru_VEGFA_site3_chr16_80016330_50\n   Location: chr16:80016316-80016336\n   Gene: N/A | Region: promoter\n   Risk Score: 0.573\n\n------------------------------------------------------------\nScoring Method:\n  Risk = 0.4 * Region + 0.35 * Gene + 0.25 * Pathway\n  Region priority: exon > promoter > intron > intergenic\n------------------------------------------------------------"
+}

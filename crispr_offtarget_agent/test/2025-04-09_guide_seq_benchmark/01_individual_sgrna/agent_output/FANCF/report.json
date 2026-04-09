@@ -1,0 +1,110 @@
+{
+  "sgRNA": "GGAATCCCTTCTGCAGCACCNGG",
+  "total_sites": 9,
+  "high_risk_count": 0,
+  "medium_risk_count": 6,
+  "low_risk_count": 3,
+  "top_hits": [
+    {
+      "chrom": "chr11",
+      "start": 22647331,
+      "end": 22647354,
+      "name": "FANCF_chr11_22647338_4816",
+      "mismatch_count": 0,
+      "strand": "-",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.64,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.4
+      }
+    },
+    {
+      "chrom": "chr18",
+      "start": 8707521,
+      "end": 8707544,
+      "name": "FANCF_chr18_8707527_2099",
+      "mismatch_count": 2,
+      "strand": "-",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.5067,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.2667
+      }
+    },
+    {
+      "chrom": "chr10",
+      "start": 37953182,
+      "end": 37953205,
+      "name": "FANCF_chr10_37953199_77",
+      "mismatch_count": 3,
+      "strand": "+",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.44,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.2
+      }
+    },
+    {
+      "chrom": "chr10",
+      "start": 43410013,
+      "end": 43410036,
+      "name": "FANCF_chr10_43410031_524",
+      "mismatch_count": 3,
+      "strand": "+",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.44,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.2
+      }
+    },
+    {
+      "chrom": "chr10",
+      "start": 73463118,
+      "end": 73463141,
+      "name": "FANCF_chr10_73463136_78",
+      "mismatch_count": 3,
+      "strand": "+",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.44,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.2
+      }
+    }
+  ],
+  "summary_text": "============================================================\nCRISPR Off-Target Risk Assessment Report\n============================================================\n\nsgRNA Sequence: GGAATCCCTTCTGCAGCACCNGG\nTotal Off-Target Sites Analyzed: 9\n\nRisk Distribution:\n  High Risk:   0 sites\n  Medium Risk: 6 sites\n  Low Risk:    3 sites\n\n------------------------------------------------------------\nTop High-Risk Off-Target Sites:\n------------------------------------------------------------\n\n1. FANCF_chr11_22647338_4816\n   Location: chr11:22647331-22647354\n   Gene: N/A | Region: promoter\n   Risk Score: 0.640\n\n2. FANCF_chr18_8707527_2099\n   Location: chr18:8707521-8707544\n   Gene: N/A | Region: promoter\n   Risk Score: 0.507\n\n3. FANCF_chr10_37953199_77\n   Location: chr10:37953182-37953205\n   Gene: N/A | Region: promoter\n   Risk Score: 0.440\n\n4. FANCF_chr10_43410031_524\n   Location: chr10:43410013-43410036\n   Gene: N/A | Region: promoter\n   Risk Score: 0.440\n\n5. FANCF_chr10_73463136_78\n   Location: chr10:73463118-73463141\n   Gene: N/A | Region: promoter\n   Risk Score: 0.440\n\n------------------------------------------------------------\nScoring Method:\n  Risk = 0.4 * Region + 0.35 * Gene + 0.25 * Pathway\n  Region priority: exon > promoter > intron > intergenic\n------------------------------------------------------------"
+}

@@ -1,0 +1,110 @@
+{
+  "sgRNA": "GACCCCCTCCACCCCGCCTCNGG",
+  "total_sites": 152,
+  "high_risk_count": 0,
+  "medium_risk_count": 19,
+  "low_risk_count": 133,
+  "top_hits": [
+    {
+      "chrom": "chr6",
+      "start": 43738555,
+      "end": 43738578,
+      "name": "VEGFA_site2_chr6_43738562_540",
+      "mismatch_count": 0,
+      "strand": "-",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.64,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.4
+      }
+    },
+    {
+      "chrom": "chr11",
+      "start": 31817476,
+      "end": 31817499,
+      "name": "VEGFA_site2_chr11_31817483_483",
+      "mismatch_count": 2,
+      "strand": "-",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.5067,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.2667
+      }
+    },
+    {
+      "chrom": "chr15",
+      "start": 33286100,
+      "end": 33286123,
+      "name": "VEGFA_site2_chr15_33286107_391",
+      "mismatch_count": 2,
+      "strand": "-",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.5067,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.2667
+      }
+    },
+    {
+      "chrom": "chr1",
+      "start": 875320,
+      "end": 875343,
+      "name": "VEGFA_site2_chr1_875337_135",
+      "mismatch_count": 3,
+      "strand": "+",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.44,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.2
+      }
+    },
+    {
+      "chrom": "chr11",
+      "start": 13948353,
+      "end": 13948376,
+      "name": "VEGFA_site2_chr11_13948370_246",
+      "mismatch_count": 3,
+      "strand": "+",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.44,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.2
+      }
+    }
+  ],
+  "summary_text": "============================================================\nCRISPR Off-Target Risk Assessment Report\n============================================================\n\nsgRNA Sequence: GACCCCCTCCACCCCGCCTCNGG\nTotal Off-Target Sites Analyzed: 152\n\nRisk Distribution:\n  High Risk:   0 sites\n  Medium Risk: 19 sites\n  Low Risk:    133 sites\n\n------------------------------------------------------------\nTop High-Risk Off-Target Sites:\n------------------------------------------------------------\n\n1. VEGFA_site2_chr6_43738562_540\n   Location: chr6:43738555-43738578\n   Gene: N/A | Region: promoter\n   Risk Score: 0.640\n\n2. VEGFA_site2_chr11_31817483_483\n   Location: chr11:31817476-31817499\n   Gene: N/A | Region: promoter\n   Risk Score: 0.507\n\n3. VEGFA_site2_chr15_33286107_391\n   Location: chr15:33286100-33286123\n   Gene: N/A | Region: promoter\n   Risk Score: 0.507\n\n4. VEGFA_site2_chr1_875337_135\n   Location: chr1:875320-875343\n   Gene: N/A | Region: promoter\n   Risk Score: 0.440\n\n5. VEGFA_site2_chr11_13948370_246\n   Location: chr11:13948353-13948376\n   Gene: N/A | Region: promoter\n   Risk Score: 0.440\n\n------------------------------------------------------------\nScoring Method:\n  Risk = 0.4 * Region + 0.35 * Gene + 0.25 * Pathway\n  Region priority: exon > promoter > intron > intergenic\n------------------------------------------------------------"
+}

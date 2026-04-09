@@ -1,0 +1,11 @@
+chrom,start,end,name,mismatch_count,strand,region_type,gene_name,gene_id,distance_to_gene,total_score,risk_level,score_components_region,score_components_gene,score_components_pathway,score_components_mismatch
+chr6,43737290,43737311,tru_VEGFA_site1_chr6_43737297_3729,0,-,promoter,,,-1,0.64,medium,0.24,0.0,0.0,0.4
+chr22,37215260,37215281,tru_VEGFA_site1_chr22_37215275_995,1,+,promoter,,,-1,0.5733,medium,0.24,0.0,0.0,0.3333
+chr5,32945259,32945280,tru_VEGFA_site1_chr5_32945274_672,1,+,promoter,,,-1,0.5733,medium,0.24,0.0,0.0,0.3333
+chr12,1988061,1988082,tru_VEGFA_site1_chr12_1988076_224,2,+,promoter,,,-1,0.5067,medium,0.24,0.0,0.0,0.2667
+chr15,65637530,65637551,tru_VEGFA_site1_chr15_65637537_1947,2,-,promoter,,,-1,0.5067,medium,0.24,0.0,0.0,0.2667
+chr17,39796321,39796342,tru_VEGFA_site1_chr17_39796328_4434,2,-,promoter,,,-1,0.5067,medium,0.24,0.0,0.0,0.2667
+chr4,8453787,8453808,tru_VEGFA_site1_chr4_8453802_23,2,+,promoter,,,-1,0.5067,medium,0.24,0.0,0.0,0.2667
+chr5,139263008,139263029,tru_VEGFA_site1_chr5_139263023_183,2,+,promoter,,,-1,0.5067,medium,0.24,0.0,0.0,0.2667
+chr6,50485666,50485687,tru_VEGFA_site1_chr6_50485681_69,2,+,promoter,,,-1,0.5067,medium,0.24,0.0,0.0,0.2667
+chr17,47317532,47317553,tru_VEGFA_site1_chr17_47317539_6,3,-,promoter,,,-1,0.44,medium,0.24,0.0,0.0,0.2

@@ -1,0 +1,4 @@
+chrom,start,end,name,mismatch_count,strand,region_type,gene_name,gene_id,distance_to_gene,total_score,risk_level,score_components_region,score_components_gene,score_components_pathway,score_components_mismatch
+chr5,87240596,87240619,HEK293_sgRNA2_chr5_87240613_1670,0,+,promoter,,,-1,0.64,medium,0.24,0.0,0.0,0.4
+chr4,90522166,90522189,HEK293_sgRNA2_chr4_90522183_99,2,+,promoter,,,-1,0.5067,medium,0.24,0.0,0.0,0.2667
+chr10,87125358,87125381,HEK293_sgRNA2_chr10_87125365_4,4,-,promoter,,,-1,0.3733,low,0.24,0.0,0.0,0.1333

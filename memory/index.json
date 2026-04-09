@@ -1,0 +1,28 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-04-03T15:49:00+08:00",
+  "totalSessions": 1,
+  "sessions": [
+    {
+      "id": "2026-04-03-001",
+      "date": "2026-04-03",
+      "startTime": "15:39",
+      "endTime": "15:49",
+      "participants": ["小北", "Helix"],
+      "tags": ["setup", "planning", "workspace", "skills"],
+      "summary": "首次会话：建立身份、配置 workspace、规划 CRISPR 和单细胞多组学技能扩展",
+      "status": "completed",
+      "filePath": "memory/sessions/2026-04-03-001.md"
+    }
+  ],
+  "topics": {
+    "crispr-offtarget": {
+      "sessions": ["2026-04-03-001"],
+      "filePath": "memory/topics/crispr-offtarget.md"
+    },
+    "single-cell-multiomics": {
+      "sessions": ["2026-04-03-001"],
+      "filePath": "memory/topics/single-cell-multiomics.md"
+    }
+  }
+}

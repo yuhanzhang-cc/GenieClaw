@@ -1,0 +1,110 @@
+{
+  "sgRNA": "GAGTCCGAGCAGAAGAAGAANGG",
+  "total_sites": 16,
+  "high_risk_count": 0,
+  "medium_risk_count": 10,
+  "low_risk_count": 6,
+  "top_hits": [
+    {
+      "chrom": "chr2",
+      "start": 73160981,
+      "end": 73161004,
+      "name": "EMX1_chr2_73160998_4521",
+      "mismatch_count": 0,
+      "strand": "+",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.64,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.4
+      }
+    },
+    {
+      "chrom": "chr5",
+      "start": 45359060,
+      "end": 45359083,
+      "name": "EMX1_chr5_45359067_3123",
+      "mismatch_count": 2,
+      "strand": "-",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.5067,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.2667
+      }
+    },
+    {
+      "chrom": "chr1",
+      "start": 23720611,
+      "end": 23720634,
+      "name": "EMX1_chr1_23720617_102",
+      "mismatch_count": 3,
+      "strand": "-",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.44,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.2
+      }
+    },
+    {
+      "chrom": "chr15",
+      "start": 44109746,
+      "end": 44109769,
+      "name": "EMX1_chr15_44109763_1445",
+      "mismatch_count": 3,
+      "strand": "+",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.44,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.2
+      }
+    },
+    {
+      "chrom": "chr2",
+      "start": 219845055,
+      "end": 219845078,
+      "name": "EMX1_chr2_219845072_700",
+      "mismatch_count": 3,
+      "strand": "+",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.44,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.2
+      }
+    }
+  ],
+  "summary_text": "============================================================\nCRISPR Off-Target Risk Assessment Report\n============================================================\n\nsgRNA Sequence: GAGTCCGAGCAGAAGAAGAANGG\nTotal Off-Target Sites Analyzed: 16\n\nRisk Distribution:\n  High Risk:   0 sites\n  Medium Risk: 10 sites\n  Low Risk:    6 sites\n\n------------------------------------------------------------\nTop High-Risk Off-Target Sites:\n------------------------------------------------------------\n\n1. EMX1_chr2_73160998_4521\n   Location: chr2:73160981-73161004\n   Gene: N/A | Region: promoter\n   Risk Score: 0.640\n\n2. EMX1_chr5_45359067_3123\n   Location: chr5:45359060-45359083\n   Gene: N/A | Region: promoter\n   Risk Score: 0.507\n\n3. EMX1_chr1_23720617_102\n   Location: chr1:23720611-23720634\n   Gene: N/A | Region: promoter\n   Risk Score: 0.440\n\n4. EMX1_chr15_44109763_1445\n   Location: chr15:44109746-44109769\n   Gene: N/A | Region: promoter\n   Risk Score: 0.440\n\n5. EMX1_chr2_219845072_700\n   Location: chr2:219845055-219845078\n   Gene: N/A | Region: promoter\n   Risk Score: 0.440\n\n------------------------------------------------------------\nScoring Method:\n  Risk = 0.4 * Region + 0.35 * Gene + 0.25 * Pathway\n  Region priority: exon > promoter > intron > intergenic\n------------------------------------------------------------"
+}

@@ -1,0 +1,2 @@
+chrom,start,end,name,mismatch_count,strand,region_type,gene_name,gene_id,distance_to_gene
+chr1,185056766,185056789,RNF2_chr1_185056773_6643,0,-,promoter,,,-1

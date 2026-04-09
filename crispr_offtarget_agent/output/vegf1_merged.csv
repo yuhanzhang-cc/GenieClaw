@@ -1,0 +1,23 @@
+chrom,start,end,name,mismatch_count,strand,region_type,gene_name,gene_id,distance_to_gene,total_score,risk_level,score_components_region,score_components_gene,score_components_pathway,Name,GUIDE-Seq Reads
+chr1,99347644,99347667,VEGFA_site1_chr1_99347651_819,3,-,promoter,,,-1,0.32,low,0.32,0.0,0.0,VEGFA_site1_chr1_99347651_819,819
+chr1,233157336,233157359,VEGFA_site1_chr1_233157353_58,4,+,promoter,,,-1,0.32,low,0.32,0.0,0.0,VEGFA_site1_chr1_233157353_58,58
+chr11,67574244,67574267,VEGFA_site1_chr11_67574261_7,5,+,promoter,,,-1,0.32,low,0.32,0.0,0.0,VEGFA_site1_chr11_67574261_7,7
+chr11,117481201,117481224,VEGFA_site1_chr11_117481208_14,4,-,promoter,,,-1,0.32,low,0.32,0.0,0.0,VEGFA_site1_chr11_117481208_14,14
+chr12,1988059,1988082,VEGFA_site1_chr12_1988076_375,3,+,promoter,,,-1,0.32,low,0.32,0.0,0.0,VEGFA_site1_chr12_1988076_375,375
+chr12,131690181,131690204,VEGFA_site1_chr12_131690198_597,2,+,promoter,,,-1,0.32,low,0.32,0.0,0.0,VEGFA_site1_chr12_131690198_597,597
+chr13,26202794,26202817,VEGFA_site1_chr13_26202811_6,3,+,promoter,,,-1,0.32,low,0.32,0.0,0.0,VEGFA_site1_chr13_26202811_6,6
+chr15,65637530,65637553,VEGFA_site1_chr15_65637537_3237,2,-,promoter,,,-1,0.32,low,0.32,0.0,0.0,VEGFA_site1_chr15_65637537_3237,3237
+chr16,8763206,8763229,VEGFA_site1_chr16_8763213_5,5,-,promoter,,,-1,0.32,low,0.32,0.0,0.0,VEGFA_site1_chr16_8763213_5,5
+chr17,39796321,39796344,VEGFA_site1_chr17_39796328_1935,4,-,promoter,,,-1,0.32,low,0.32,0.0,0.0,VEGFA_site1_chr17_39796328_1935,1935
+chr17,47317532,47317555,VEGFA_site1_chr17_47317539_324,5,-,promoter,,,-1,0.32,low,0.32,0.0,0.0,VEGFA_site1_chr17_47317539_324,324
+chr22,19698456,19698479,VEGFA_site1_chr22_19698463_47,4,-,promoter,,,-1,0.32,low,0.32,0.0,0.0,VEGFA_site1_chr22_19698463_47,47
+chr22,37215258,37215281,VEGFA_site1_chr22_37215275_249,1,+,promoter,,,-1,0.32,low,0.32,0.0,0.0,VEGFA_site1_chr22_37215275_249,249
+chr3,125633985,125634008,VEGFA_site1_chr3_125633992_4,5,-,promoter,,,-1,0.32,low,0.32,0.0,0.0,VEGFA_site1_chr3_125633992_4,4
+chr3,128284314,128284337,VEGFA_site1_chr3_128284321_16,4,-,promoter,,,-1,0.32,low,0.32,0.0,0.0,VEGFA_site1_chr3_128284321_16,16
+chr3,195871257,195871280,VEGFA_site1_chr3_195871264_11,5,-,promoter,,,-1,0.32,low,0.32,0.0,0.0,VEGFA_site1_chr3_195871264_11,11
+chr4,8453785,8453808,VEGFA_site1_chr4_8453802_24,3,+,promoter,,,-1,0.32,low,0.32,0.0,0.0,VEGFA_site1_chr4_8453802_24,24
+chr5,7067141,7067164,VEGFA_site1_chr5_7067158_115,4,+,promoter,,,-1,0.32,low,0.32,0.0,0.0,VEGFA_site1_chr5_7067158_115,115
+chr5,32945257,32945280,VEGFA_site1_chr5_32945275_246,2,+,promoter,,,-1,0.32,low,0.32,0.0,0.0,VEGFA_site1_chr5_32945275_246,246
+chr5,56172072,56172095,VEGFA_site1_chr5_56172097_50,4,-,promoter,,,-1,0.32,low,0.32,0.0,0.0,VEGFA_site1_chr5_56172097_50,50
+chr6,14316366,14316389,VEGFA_site1_chr6_14316373_241,4,-,promoter,,,-1,0.32,low,0.32,0.0,0.0,VEGFA_site1_chr6_14316373_241,241
+chr6,43737290,43737313,VEGFA_site1_chr6_43737297_2685,0,-,promoter,,,-1,0.32,low,0.32,0.0,0.0,VEGFA_site1_chr6_43737297_2685,2685

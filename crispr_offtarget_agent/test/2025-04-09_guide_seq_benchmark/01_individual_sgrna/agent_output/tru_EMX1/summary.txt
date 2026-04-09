@@ -1,0 +1,41 @@
+============================================================
+CRISPR Off-Target Risk Assessment Report
+============================================================
+
+sgRNA Sequence: GTCCGAGCAGAAGAAGAANGG
+Total Off-Target Sites Analyzed: 4
+
+Risk Distribution:
+  High Risk:   0 sites
+  Medium Risk: 4 sites
+  Low Risk:    0 sites
+
+------------------------------------------------------------
+Top High-Risk Off-Target Sites:
+------------------------------------------------------------
+
+1. tru_EMX1_chr2_73160998_7539
+   Location: chr2:73160983-73161004
+   Gene: N/A | Region: promoter
+   Risk Score: 0.640
+
+2. tru_EMX1_chr6_9118799_189
+   Location: chr6:9118792-9118813
+   Gene: N/A | Region: promoter
+   Risk Score: 0.573
+
+3. tru_EMX1_chr1_151027597_12
+   Location: chr1:151027591-151027612
+   Gene: N/A | Region: promoter
+   Risk Score: 0.440
+
+4. tru_EMX1_chr3_95690185_28
+   Location: chr3:95690179-95690200
+   Gene: N/A | Region: promoter
+   Risk Score: 0.440
+
+------------------------------------------------------------
+Scoring Method:
+  Risk = 0.4 * Region + 0.35 * Gene + 0.25 * Pathway
+  Region priority: exon > promoter > intron > intergenic
+------------------------------------------------------------

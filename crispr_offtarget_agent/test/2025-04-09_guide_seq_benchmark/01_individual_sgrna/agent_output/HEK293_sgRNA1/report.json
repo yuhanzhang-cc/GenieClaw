@@ -1,0 +1,110 @@
+{
+  "sgRNA": "GGGAAAGACCCAGCATCCGTNGG",
+  "total_sites": 10,
+  "high_risk_count": 0,
+  "medium_risk_count": 7,
+  "low_risk_count": 3,
+  "top_hits": [
+    {
+      "chrom": "chr9",
+      "start": 110103687,
+      "end": 110103710,
+      "name": "HEK293_sgRNA1_chr9_110103704_1975",
+      "mismatch_count": 0,
+      "strand": "+",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.64,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.4
+      }
+    },
+    {
+      "chrom": "chr1",
+      "start": 201992423,
+      "end": 201992446,
+      "name": "HEK293_sgRNA1_chr1_201992440_781",
+      "mismatch_count": 2,
+      "strand": "+",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.5067,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.2667
+      }
+    },
+    {
+      "chrom": "chr10",
+      "start": 123094929,
+      "end": 123094952,
+      "name": "HEK293_sgRNA1_chr10_123094946_265",
+      "mismatch_count": 3,
+      "strand": "+",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.44,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.2
+      }
+    },
+    {
+      "chrom": "chr22",
+      "start": 43689582,
+      "end": 43689605,
+      "name": "HEK293_sgRNA1_chr22_43689599_3",
+      "mismatch_count": 3,
+      "strand": "+",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.44,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.2
+      }
+    },
+    {
+      "chrom": "chr22",
+      "start": 47970507,
+      "end": 47970530,
+      "name": "HEK293_sgRNA1_chr22_47970524_6",
+      "mismatch_count": 3,
+      "strand": "+",
+      "region_type": "promoter",
+      "gene_name": null,
+      "gene_id": null,
+      "distance_to_gene": -1,
+      "total_score": 0.44,
+      "risk_level": "medium",
+      "score_components": {
+        "region": 0.24,
+        "gene": 0.0,
+        "pathway": 0.0,
+        "mismatch": 0.2
+      }
+    }
+  ],
+  "summary_text": "============================================================\nCRISPR Off-Target Risk Assessment Report\n============================================================\n\nsgRNA Sequence: GGGAAAGACCCAGCATCCGTNGG\nTotal Off-Target Sites Analyzed: 10\n\nRisk Distribution:\n  High Risk:   0 sites\n  Medium Risk: 7 sites\n  Low Risk:    3 sites\n\n------------------------------------------------------------\nTop High-Risk Off-Target Sites:\n------------------------------------------------------------\n\n1. HEK293_sgRNA1_chr9_110103704_1975\n   Location: chr9:110103687-110103710\n   Gene: N/A | Region: promoter\n   Risk Score: 0.640\n\n2. HEK293_sgRNA1_chr1_201992440_781\n   Location: chr1:201992423-201992446\n   Gene: N/A | Region: promoter\n   Risk Score: 0.507\n\n3. HEK293_sgRNA1_chr10_123094946_265\n   Location: chr10:123094929-123094952\n   Gene: N/A | Region: promoter\n   Risk Score: 0.440\n\n4. HEK293_sgRNA1_chr22_43689599_3\n   Location: chr22:43689582-43689605\n   Gene: N/A | Region: promoter\n   Risk Score: 0.440\n\n5. HEK293_sgRNA1_chr22_47970524_6\n   Location: chr22:47970507-47970530\n   Gene: N/A | Region: promoter\n   Risk Score: 0.440\n\n------------------------------------------------------------\nScoring Method:\n  Risk = 0.4 * Region + 0.35 * Gene + 0.25 * Pathway\n  Region priority: exon > promoter > intron > intergenic\n------------------------------------------------------------"
+}

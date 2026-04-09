@@ -1,0 +1,49 @@
+# CRISPR Off-Target Risk Scoring Configuration
+
+# Scoring weights (should sum to 1.0 for interpretability)
+weights:
+  region: 0.30        # Genomic region type weight
+  gene: 0.20          # Gene importance weight
+  pathway: 0.10       # Pathway importance weight
+  mismatch: 0.40      # Mismatch count weight (higher weight = more penalty for fewer mismatches)
+
+# Region priority multipliers (higher = higher risk)
+region_priority:
+  exon: 1.0
+  promoter: 0.8
+  intron: 0.4
+  intergenic: 0.1
+  unknown: 0.5
+
+# Mismatch scoring configuration
+mismatch:
+  max_mismatches: 6   # Maximum mismatches to consider
+  # Mismatch score = 1 - (mismatch_count / max_mismatches)
+  # Fewer mismatches = higher risk
+
+# Gene importance configuration
+gene_importance:
+  essential_genes_list: "data/essential_genes.txt"
+  default_weight: 0.5
+  essential_weight: 1.0
+
+# Pathway importance configuration
+pathway_importance:
+  default_weight: 0.5
+
+# Score thresholds for risk categorization
+thresholds:
+  high_risk: 0.7
+  medium_risk: 0.4
+  low_risk: 0.0
+
+# LLM Configuration
+llm:
+  max_sites_to_interpret: 10
+  temperature: 0.3
+  max_tokens: 1000
+
+# Pipeline settings
+pipeline:
+  default_output_format: csv
+  save_intermediate: true

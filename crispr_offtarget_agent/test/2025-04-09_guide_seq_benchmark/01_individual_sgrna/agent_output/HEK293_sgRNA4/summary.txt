@@ -1,0 +1,46 @@
+============================================================
+CRISPR Off-Target Risk Assessment Report
+============================================================
+
+sgRNA Sequence: GGCACTGCGGCTGGAGGTGGNGG
+Total Off-Target Sites Analyzed: 134
+
+Risk Distribution:
+  High Risk:   0 sites
+  Medium Risk: 61 sites
+  Low Risk:    73 sites
+
+------------------------------------------------------------
+Top High-Risk Off-Target Sites:
+------------------------------------------------------------
+
+1. HEK293_sgRNA4_chr20_31349772_1054
+   Location: chr20:31349755-31349778
+   Gene: N/A | Region: promoter
+   Risk Score: 0.640
+
+2. HEK293_sgRNA4_chr10_126694874_1375
+   Location: chr10:126694857-126694880
+   Gene: N/A | Region: promoter
+   Risk Score: 0.507
+
+3. HEK293_sgRNA4_chr13_27629410_664
+   Location: chr13:27629403-27629426
+   Gene: N/A | Region: promoter
+   Risk Score: 0.507
+
+4. HEK293_sgRNA4_chr15_41044241_1002
+   Location: chr15:41044235-41044258
+   Gene: N/A | Region: promoter
+   Risk Score: 0.507
+
+5. HEK293_sgRNA4_chr18_37194557_249
+   Location: chr18:37194551-37194574
+   Gene: N/A | Region: promoter
+   Risk Score: 0.507
+
+------------------------------------------------------------
+Scoring Method:
+  Risk = 0.4 * Region + 0.35 * Gene + 0.25 * Pathway
+  Region priority: exon > promoter > intron > intergenic
+------------------------------------------------------------

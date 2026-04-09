@@ -1,0 +1,5 @@
+chrom,start,end,name,mismatch_count,strand,region_type,gene_name,gene_id,distance_to_gene,total_score,risk_level,score_components_region,score_components_gene,score_components_pathway,score_components_mismatch
+chr2,73160983,73161004,tru_EMX1_chr2_73160998_7539,0,+,promoter,,,-1,0.64,medium,0.24,0.0,0.0,0.4
+chr6,9118792,9118813,tru_EMX1_chr6_9118799_189,1,-,promoter,,,-1,0.5733,medium,0.24,0.0,0.0,0.3333
+chr1,151027591,151027612,tru_EMX1_chr1_151027597_12,3,-,promoter,,,-1,0.44,medium,0.24,0.0,0.0,0.2
+chr3,95690179,95690200,tru_EMX1_chr3_95690185_28,3,-,promoter,,,-1,0.44,medium,0.24,0.0,0.0,0.2

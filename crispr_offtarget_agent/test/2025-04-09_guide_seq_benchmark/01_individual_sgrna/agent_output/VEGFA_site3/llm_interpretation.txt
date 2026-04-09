@@ -1,0 +1,26 @@
+[MOCK LLM RESPONSE]
+
+Based on the provided off-target analysis data, here is a summary:
+
+CRISPR Off-Target Risk Analysis for sgRNA: GGTGAGTGAGTGTGTGCGTGNGG
+
+Total high-risk sites identified: 5
+
+Top off-target sites by risk score:
+
+1. VEGFA_site3_chr6_43737470_2440
+   Location: chr6:43737453-43737476 (+)
+   Region: promoter
+   Gene: None
+   Mismatches: 0
+   Risk Score: 0.640 (MEDIUM)
+   Score Breakdown:
+     - Region component: 0.240
+     - Gene importance: 0.000
+     - Pathway involvement: 0.000
+
+2. VEGFA_site3_chr11_68851138_1535
+   Location: chr11:68851125-68851148 (+)
+   Region: ...
+
+[This is a mock response. Configure OPENAI_API_KEY for real LLM generation.]
