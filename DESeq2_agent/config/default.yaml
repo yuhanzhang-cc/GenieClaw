@@ -1,0 +1,38 @@
+# DESeq2 Analysis Configuration
+
+# Filtering parameters
+filtering:
+  min_count: 10           # Minimum count across all samples
+  min_samples: 3          # Minimum samples with count > min_count
+
+# DESeq2 parameters
+deseq2:
+  alpha: 0.05             # Significance threshold
+  lfc_threshold: 0        # Log2 fold change threshold (0 = test any change)
+  independent_filtering: true
+  cooks_cutoff: true
+
+# Result filtering
+results:
+  padj_threshold: 0.05    # Adjusted p-value threshold for DEGs
+  lfc_threshold: 1        # |log2FC| > 1 for significant DEGs
+  top_n: 50               # Number of top DEGs to report
+
+# Visualization
+visualization:
+  volcano:
+    fc_cutoff: 1          # x-axis cutoff lines
+    pval_cutoff: 0.05     # y-axis cutoff line
+    point_size: 2
+    label_size: 3
+  pca:
+    ntop: 500             # Top variable genes for PCA
+  heatmap:
+    ntop: 50              # Top DEGs for heatmap
+
+# LLM interpretation
+llm:
+  model: "gpt-4"
+  temperature: 0.3
+  max_tokens: 2000
+  mock_mode: true         # Set to false to use real LLM API

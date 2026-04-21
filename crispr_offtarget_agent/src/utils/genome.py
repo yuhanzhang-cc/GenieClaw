@@ -8,6 +8,17 @@ from typing import Optional, Dict
 from src.utils.bedtools import run_bedtools_closest
 
 
+def _normalize_chrom(chrom: str) -> str:
+    """Normalize chromosome name for GTF compatibility.
+    
+    Converts 'chr1' -> '1', 'chrX' -> 'X', etc.
+    Ensembl GTF files use numeric/letter chromosome names without 'chr' prefix.
+    """
+    if chrom.startswith('chr'):
+        return chrom[3:]
+    return chrom
+
+
 def find_nearest_gene(
     chrom: str,
     start: int,
@@ -26,10 +37,13 @@ def find_nearest_gene(
     Returns:
         Dict with gene info or None if not found
     """
+    # Normalize chromosome name for GTF compatibility
+    chrom_normalized = _normalize_chrom(chrom)
+    
     # Create temporary BED file for query
     with tempfile.NamedTemporaryFile(mode='w', suffix='.bed', delete=False) as f:
         query_path = f.name
-        f.write(f"{chrom}\t{start}\t{end}\tquery\t0\t+\n")
+        f.write(f"{chrom_normalized}\t{start}\t{end}\tquery\t0\t+\n")
     
     try:
         # Convert annotation to BED if needed
@@ -50,9 +64,9 @@ def find_nearest_gene(
                 if not line:
                     continue
                 parts = line.split('\t')
-                if len(parts) >= 13:
+                if len(parts) >= 14:
                     distance = int(parts[-1])
-                    gene_attrs = parts[11] if len(parts) > 11 else ""
+                    gene_attrs = parts[12] if len(parts) > 12 else ""
                     gene_name = _parse_gene_name(gene_attrs)
                     gene_id = _parse_gene_id(gene_attrs)
                     
@@ -73,8 +87,9 @@ def find_nearest_gene(
 
 
 def _convert_gtf_to_genes_bed(gtf_path: Path, output_path: str) -> None:
-    """Convert GTF to BED with gene entries only."""
-    with open(gtf_path) as f_in, open(output_path, 'w') as f_out:
+    """Convert GTF to BED with gene entries only, sorted by chrom and start."""
+    entries = []
+    with open(gtf_path) as f_in:
         for line in f_in:
             if line.startswith('#'):
                 continue
@@ -90,6 +105,13 @@ def _convert_gtf_to_genes_bed(gtf_path: Path, output_path: str) -> None:
             strand = parts[6]
             attrs = parts[8]
             
+            entries.append((chrom, start, end, strand, attrs))
+    
+    # Sort by chrom, then by start position
+    entries.sort(key=lambda x: (x[0], x[1]))
+    
+    with open(output_path, 'w') as f_out:
+        for chrom, start, end, strand, attrs in entries:
             f_out.write(f"{chrom}\t{start}\t{end}\tgene\t0\t{strand}\t{attrs}\n")
 
 

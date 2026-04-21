@@ -8,7 +8,7 @@ from typing import List, Optional
 
 from src.models.schema import OffTargetSite, AnnotatedSite, RegionType
 from src.utils.bedtools import run_bedtools_intersect
-from src.utils.genome import find_nearest_gene
+from src.utils.genome import find_nearest_gene, _normalize_chrom
 
 
 class GenomicContextAnnotator:
@@ -40,11 +40,12 @@ class GenomicContextAnnotator:
         Returns:
             List of annotated sites
         """
-        # Create temporary BED file from sites
+        # Create temporary BED file from sites (normalize chrom names for GTF)
         with tempfile.NamedTemporaryFile(mode='w', suffix='.bed', delete=False) as f:
             bed_path = f.name
             for site in sites:
-                f.write(f"{site.chrom}\t{site.start}\t{site.end}\t{site.name}\t"
+                chrom_normalized = _normalize_chrom(site.chrom)
+                f.write(f"{chrom_normalized}\t{site.start}\t{site.end}\t{site.name}\t"
                        f"{site.mismatch_count}\t{site.strand}\n")
         
         try:
@@ -103,9 +104,9 @@ class GenomicContextAnnotator:
                 if not line:
                     continue
                 parts = line.split('\t')
-                if len(parts) >= 12:
+                if len(parts) >= 13:
                     site_name = parts[3]
-                    gene_attrs = parts[11] if len(parts) > 11 else ""
+                    gene_attrs = parts[12] if len(parts) > 12 else ""
                     gene_name = self._parse_gene_name(gene_attrs)
                     gene_id = self._parse_gene_id(gene_attrs)
                     hits[site_name] = {
@@ -126,8 +127,9 @@ class GenomicContextAnnotator:
         output_path: str,
         feature_type: str,
     ) -> None:
-        """Convert GTF to BED format, filtering by feature type."""
-        with open(gtf_path) as f_in, open(output_path, 'w') as f_out:
+        """Convert GTF to BED format, filtering by feature type, sorted for bedtools."""
+        entries = []
+        with open(gtf_path) as f_in:
             for line in f_in:
                 if line.startswith('#'):
                     continue
@@ -143,7 +145,14 @@ class GenomicContextAnnotator:
                 strand = parts[6]
                 attrs = parts[8]
                 
-                f_out.write(f"{chrom}\t{start}\t{end}\t{feature_type}\t0\t{strand}\t{attrs}\n")
+                entries.append((chrom, start, end, feature_type, strand, attrs))
+        
+        # Sort by chrom, then by start position (required for bedtools)
+        entries.sort(key=lambda x: (x[0], x[1]))
+        
+        with open(output_path, 'w') as f_out:
+            for chrom, start, end, feature, strand, attrs in entries:
+                f_out.write(f"{chrom}\t{start}\t{end}\t{feature}\t0\t{strand}\t{attrs}\n")
     
     def _annotate_site(
         self,

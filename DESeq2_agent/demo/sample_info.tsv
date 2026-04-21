@@ -1,0 +1,5 @@
+sample	condition	batch
+sample_A1	control	1
+sample_A2	control	1
+sample_B1	treatment	1
+sample_B2	treatment	1
