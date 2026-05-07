@@ -1,0 +1,65 @@
+{
+  "dataset": "Lung_atlas",
+  "n_cells": 5000,
+  "n_genes": 2000,
+  "features": {
+    "n_cells": 5000,
+    "n_genes": 2000,
+    "n_batches": 16,
+    "n_cell_types": 17,
+    "batch_entropy": 2.6628550571984744,
+    "batch_balance_score": 0.6803198359215255,
+    "cells_per_batch_mean": 312.5,
+    "cells_per_batch_std": 146.84277306016799,
+    "cell_type_entropy": 2.459648876660301,
+    "cell_type_per_batch_mean": 9.375,
+    "pcr_batch_r2": 0.5,
+    "batch_cell_type_overlap": 0.46555080336330334,
+    "sparsity": 0.0,
+    "mean_counts_per_cell": -3.495469894488009,
+    "median_genes_per_cell": 2000.0,
+    "feature_complexity": 0.5
+  },
+  "results": [
+    {
+      "method": "No Integration",
+      "success": true,
+      "performance": {
+        "batch_correction": 0.9955931263975799,
+        "bio_conservation": 0.19647496938705444,
+        "total": 0.5960340478923172
+      },
+      "runtime": 0.3098781108856201
+    },
+    {
+      "method": "Harmony",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.0858272463083267,
+        "bio_conservation": 0.19519799947738647,
+        "total": 0.6405126228928566
+      },
+      "runtime": 2.5631611347198486
+    },
+    {
+      "method": "scVI",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.043638687580824,
+        "bio_conservation": 0.1375333070755005,
+        "total": 0.5905859973281622
+      },
+      "runtime": 55.44349431991577
+    },
+    {
+      "method": "BBKNN",
+      "success": true,
+      "performance": {
+        "batch_correction": 0.9955931263975799,
+        "bio_conservation": 0.19647496938705444,
+        "total": 0.5960340478923172
+      },
+      "runtime": 1.1572787761688232
+    }
+  ]
+}

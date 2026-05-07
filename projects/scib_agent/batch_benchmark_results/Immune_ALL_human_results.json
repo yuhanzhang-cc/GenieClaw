@@ -1,0 +1,54 @@
+{
+  "dataset": "Immune_ALL_human",
+  "n_cells": 33506,
+  "n_genes": 2000,
+  "batch_key": "batch",
+  "label_key": null,
+  "features": null,
+  "results": [
+    {
+      "method": "No Integration",
+      "performance": {
+        "batch_correction": 1.0491345077753067,
+        "bio_conservation": 0.5,
+        "total": 0.7745672538876534
+      },
+      "runtime": 9.41246485710144,
+      "success": true,
+      "error": null
+    },
+    {
+      "method": "Harmony",
+      "performance": {
+        "batch_correction": 1.1156601309776306,
+        "bio_conservation": 0.5,
+        "total": 0.8078300654888153
+      },
+      "runtime": 17.93637180328369,
+      "success": true,
+      "error": null
+    },
+    {
+      "method": "scVI",
+      "performance": {
+        "batch_correction": 1.0491345077753067,
+        "bio_conservation": 0.5,
+        "total": 0.7745672538876534
+      },
+      "runtime": 9.397550106048584,
+      "success": true,
+      "error": null
+    },
+    {
+      "method": "BBKNN",
+      "performance": {
+        "batch_correction": 1.0491345077753067,
+        "bio_conservation": 0.5,
+        "total": 0.7745672538876534
+      },
+      "runtime": 15.593830585479736,
+      "success": true,
+      "error": null
+    }
+  ]
+}

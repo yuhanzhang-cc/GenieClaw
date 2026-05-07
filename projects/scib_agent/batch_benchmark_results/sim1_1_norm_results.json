@@ -1,0 +1,54 @@
+{
+  "dataset": "sim1_1_norm",
+  "n_cells": 12097,
+  "n_genes": 2000,
+  "batch_key": "Batch",
+  "label_key": null,
+  "features": null,
+  "results": [
+    {
+      "method": "No Integration",
+      "performance": {
+        "batch_correction": 0.7853927463293076,
+        "bio_conservation": 0.5,
+        "total": 0.6426963731646538
+      },
+      "runtime": 1.458940029144287,
+      "success": true,
+      "error": null
+    },
+    {
+      "method": "Harmony",
+      "performance": {
+        "batch_correction": 1.0812910199165344,
+        "bio_conservation": 0.5,
+        "total": 0.7906455099582672
+      },
+      "runtime": 3.5051963329315186,
+      "success": true,
+      "error": null
+    },
+    {
+      "method": "scVI",
+      "performance": {
+        "batch_correction": 0.7853927463293076,
+        "bio_conservation": 0.5,
+        "total": 0.6426963731646538
+      },
+      "runtime": 1.480541706085205,
+      "success": true,
+      "error": null
+    },
+    {
+      "method": "BBKNN",
+      "performance": {
+        "batch_correction": 0.7853927463293076,
+        "bio_conservation": 0.5,
+        "total": 0.6426963731646538
+      },
+      "runtime": 6.379094123840332,
+      "success": true,
+      "error": null
+    }
+  ]
+}

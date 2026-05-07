@@ -1,0 +1,77 @@
+{
+  "dataset": "human_pancreas_large",
+  "base_dataset": "human_pancreas",
+  "variant_type": "large",
+  "n_cells": 6000,
+  "n_genes": 2000,
+  "features": {
+    "n_cells": 6000,
+    "n_genes": 2000,
+    "n_batches": 9,
+    "n_cell_types": 14,
+    "batch_entropy": 2.093188431743181,
+    "batch_balance_score": 0.6734445373432484,
+    "cells_per_batch_mean": 666.6666666666666,
+    "cells_per_batch_std": 323.26885095845535,
+    "cell_type_entropy": 1.8240302351025037,
+    "cell_type_per_batch_mean": 10.88888888888889,
+    "pcr_batch_r2": 0.5,
+    "batch_cell_type_overlap": 0.6788222579889245,
+    "sparsity": 0.0,
+    "mean_counts_per_cell": -5.261022567749023,
+    "median_genes_per_cell": 2000.0,
+    "feature_complexity": 0.5
+  },
+  "results": [
+    {
+      "method": "No Integration",
+      "success": true,
+      "performance": {
+        "batch_correction": 0.9750736281275749,
+        "bio_conservation": 0.18484598398208618,
+        "total": 0.5799598060548306
+      },
+      "runtime": 0.43279314041137695
+    },
+    {
+      "method": "Harmony",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.1672819554805756,
+        "bio_conservation": 0.34054628014564514,
+        "total": 0.7539141178131104
+      },
+      "runtime": 2.716172695159912
+    },
+    {
+      "method": "Scanorama",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.066118328430377,
+        "bio_conservation": 0.2029287465775802,
+        "total": 0.6345235375039786
+      },
+      "runtime": 3.563836097717285
+    },
+    {
+      "method": "ComBat",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.094486452639103,
+        "bio_conservation": 0.23122061789035797,
+        "total": 0.6628535352647305
+      },
+      "runtime": 2.4483697414398193
+    },
+    {
+      "method": "BBKNN",
+      "success": true,
+      "performance": {
+        "batch_correction": 0.9750736281275749,
+        "bio_conservation": 0.18484598398208618,
+        "total": 0.5799598060548306
+      },
+      "runtime": 1.071439504623413
+    }
+  ]
+}

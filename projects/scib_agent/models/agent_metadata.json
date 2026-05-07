@@ -1,0 +1,13 @@
+{
+  "n_samples": 21,
+  "methods": [
+    "No Integration",
+    "Harmony",
+    "scVI",
+    "Scanorama",
+    "BBKNN",
+    "ComBat",
+    "LIGER-simple"
+  ],
+  "training_date": "2026-05-07T13:27:39.217033"
+}

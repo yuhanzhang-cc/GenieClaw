@@ -1,0 +1,54 @@
+{
+  "dataset": "Immune_ALL_hum_mou",
+  "n_cells": 50000,
+  "n_genes": 2000,
+  "batch_key": "batch",
+  "label_key": null,
+  "features": null,
+  "results": [
+    {
+      "method": "No Integration",
+      "performance": {
+        "batch_correction": 1.0068478514440358,
+        "bio_conservation": 0.5,
+        "total": 0.7534239257220179
+      },
+      "runtime": 16.68645167350769,
+      "success": true,
+      "error": null
+    },
+    {
+      "method": "Harmony",
+      "performance": {
+        "batch_correction": 1.0920511782169342,
+        "bio_conservation": 0.5,
+        "total": 0.7960255891084671
+      },
+      "runtime": 42.13973259925842,
+      "success": true,
+      "error": null
+    },
+    {
+      "method": "scVI",
+      "performance": {
+        "batch_correction": 1.0068478514440358,
+        "bio_conservation": 0.5,
+        "total": 0.7534239257220179
+      },
+      "runtime": 16.12088418006897,
+      "success": true,
+      "error": null
+    },
+    {
+      "method": "BBKNN",
+      "performance": {
+        "batch_correction": 1.0068478514440358,
+        "bio_conservation": 0.5,
+        "total": 0.7534239257220179
+      },
+      "runtime": 32.04581952095032,
+      "success": true,
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "dataset": "human_pancreas_norm_complexBatch",
+  "n_cells": 16382,
+  "n_genes": 19093,
+  "n_batches": 9,
+  "n_cell_types": 14,
+  "features": {
+    "n_cells": 16382,
+    "n_genes": 2000,
+    "n_batches": 9,
+    "n_cell_types": 14,
+    "batch_entropy": 2.0954374726917644,
+    "batch_balance_score": 0.6741455225303994,
+    "cells_per_batch_mean": 1820.2222222222222,
+    "cells_per_batch_std": 879.8212570996704,
+    "cell_type_entropy": 1.8198821441619975,
+    "cell_type_per_batch_mean": 12.444444444444445,
+    "pcr_batch_r2": 0.5,
+    "batch_cell_type_overlap": 0.811965811965812,
+    "sparsity": 0.0,
+    "mean_counts_per_cell": -10.50472354888916,
+    "median_genes_per_cell": 2000.0,
+    "feature_complexity": 0.5
+  },
+  "results": [
+    {
+      "method": "No Integration",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.1045367792248726,
+        "bio_conservation": 0.22277872264385223,
+        "total": 0.6636577509343624
+      },
+      "runtime": 4.5461931228637695,
+      "error": null
+    },
+    {
+      "method": "Harmony",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.2306874096393585,
+        "bio_conservation": 0.39094775915145874,
+        "total": 0.8108175843954086
+      },
+      "runtime": 9.867250919342041,
+      "error": null
+    },
+    {
+      "method": "scVI",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.1045367792248726,
+        "bio_conservation": 0.22277872264385223,
+        "total": 0.6636577509343624
+      },
+      "runtime": 5.6708996295928955,
+      "error": null
+    },
+    {
+      "method": "Scanorama",
+      "success": false,
+      "performance": {
+        "total": 0,
+        "batch_correction": 0,
+        "bio_conservation": 0
+      },
+      "runtime": 0.1292707920074463,
+      "error": "'numpy.ndarray' object has no attribute 'X'"
+    },
+    {
+      "method": "BBKNN",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.1045367792248726,
+        "bio_conservation": 0.22277872264385223,
+        "total": 0.6636577509343624
+      },
+      "runtime": 7.608597040176392,
+      "error": null
+    }
+  ]
+}

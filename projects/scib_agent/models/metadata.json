@@ -1,0 +1,9 @@
+{
+  "trained_at": "2026-04-29T22:40:57.007475",
+  "db_path": "data/scib_benchmark/real_variants_training.db",
+  "models": [
+    "total",
+    "batch",
+    "bio"
+  ]
+}

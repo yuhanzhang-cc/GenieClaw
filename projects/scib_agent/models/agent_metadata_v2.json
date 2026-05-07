@@ -1,0 +1,17 @@
+{
+  "n_samples": 30,
+  "methods": [
+    "No Integration",
+    "Harmony",
+    "scVI",
+    "Scanorama",
+    "BBKNN",
+    "ComBat",
+    "LIGER-simple",
+    "ICA",
+    "UMAP-embed",
+    "PCA-batch"
+  ],
+  "training_date": "2026-05-07T13:47:08.721432",
+  "model_type": "Random Forest + Gradient Boosting"
+}

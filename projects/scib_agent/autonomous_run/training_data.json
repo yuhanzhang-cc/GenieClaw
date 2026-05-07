@@ -1,0 +1,242 @@
+[
+  {
+    "dataset": "batch_0.3",
+    "method": "No Integration",
+    "batch_correction": 0.7253104531802275,
+    "bio_conservation": 0.5771774291992188,
+    "total": 0.6364306387916223,
+    "runtime": 36.96484875679016
+  },
+  {
+    "dataset": "batch_0.3",
+    "method": "Harmony",
+    "batch_correction": 0.7022867419764882,
+    "bio_conservation": 0.5706645011901855,
+    "total": 0.6233133975047066,
+    "runtime": 6.4583775997161865
+  },
+  {
+    "dataset": "batch_0.3",
+    "method": "scVI",
+    "batch_correction": 0.7118346384423979,
+    "bio_conservation": 0.5782111644744873,
+    "total": 0.6316605540616516,
+    "runtime": 49.108675718307495
+  },
+  {
+    "dataset": "batch_0.5",
+    "method": "No Integration",
+    "batch_correction": 0.7253095710314847,
+    "bio_conservation": 0.5771774768829345,
+    "total": 0.6364303145423547,
+    "runtime": 6.3647589683532715
+  },
+  {
+    "dataset": "batch_0.5",
+    "method": "Harmony",
+    "batch_correction": 0.7022861220881825,
+    "bio_conservation": 0.5706645488739014,
+    "total": 0.6233131781596138,
+    "runtime": 7.043142080307007
+  },
+  {
+    "dataset": "batch_0.5",
+    "method": "scVI",
+    "batch_correction": 0.7118347576516875,
+    "bio_conservation": 0.5782111644744873,
+    "total": 0.6316606017453673,
+    "runtime": 46.51332998275757
+  },
+  {
+    "dataset": "overlap_0.5",
+    "method": "No Integration",
+    "batch_correction": 0.5763365686362147,
+    "bio_conservation": 0.575834321975708,
+    "total": 0.5760352206399107,
+    "runtime": 5.932648420333862
+  },
+  {
+    "dataset": "overlap_0.5",
+    "method": "Harmony",
+    "batch_correction": 0.552695949175277,
+    "bio_conservation": 0.5687399864196777,
+    "total": 0.5623223715219174,
+    "runtime": 6.608131647109985
+  },
+  {
+    "dataset": "overlap_0.5",
+    "method": "scVI",
+    "batch_correction": 0.5606437392247624,
+    "bio_conservation": 0.5760682106018067,
+    "total": 0.569898422050989,
+    "runtime": 46.00735688209534
+  },
+  {
+    "dataset": "overlap_0.7",
+    "method": "No Integration",
+    "batch_correction": 0.6839361824965408,
+    "bio_conservation": 0.5753304958343506,
+    "total": 0.6187727704992266,
+    "runtime": 6.147740125656128
+  },
+  {
+    "dataset": "overlap_0.7",
+    "method": "Harmony",
+    "batch_correction": 0.6653481584109089,
+    "bio_conservation": 0.5688801288604737,
+    "total": 0.6074673406806477,
+    "runtime": 6.802030801773071
+  },
+  {
+    "dataset": "overlap_0.7",
+    "method": "scVI",
+    "batch_correction": 0.6710890463693893,
+    "bio_conservation": 0.5752951622009277,
+    "total": 0.6136127158683123,
+    "runtime": 46.086880922317505
+  },
+  {
+    "dataset": "original",
+    "method": "No Integration",
+    "batch_correction": 0.7253104531802275,
+    "bio_conservation": 0.5771774768829345,
+    "total": 0.6364306674018517,
+    "runtime": 6.490482330322266
+  },
+  {
+    "dataset": "original",
+    "method": "Harmony",
+    "batch_correction": 0.7022856929347402,
+    "bio_conservation": 0.5706645011901855,
+    "total": 0.6233129778880074,
+    "runtime": 7.053360223770142
+  },
+  {
+    "dataset": "original",
+    "method": "scVI",
+    "batch_correction": 0.7118341616052397,
+    "bio_conservation": 0.5782111167907715,
+    "total": 0.6316603347165588,
+    "runtime": 46.27265930175781
+  },
+  {
+    "dataset": "batch_0.4",
+    "method": "No Integration",
+    "batch_correction": 0.7253072822131255,
+    "bio_conservation": 0.5774189949035644,
+    "total": 0.6365743098273888,
+    "runtime": 6.383427381515503
+  },
+  {
+    "dataset": "batch_0.4",
+    "method": "Harmony",
+    "batch_correction": 0.7022872664973623,
+    "bio_conservation": 0.5706645011901855,
+    "total": 0.6233136073130563,
+    "runtime": 7.327595233917236
+  },
+  {
+    "dataset": "batch_0.4",
+    "method": "scVI",
+    "batch_correction": 0.7113052041272867,
+    "bio_conservation": 0.5782111167907715,
+    "total": 0.6314487517253776,
+    "runtime": 46.232601165771484
+  },
+  {
+    "dataset": "batch_0.1",
+    "method": "No Integration",
+    "batch_correction": 0.7253109300173857,
+    "bio_conservation": 0.5771774291992188,
+    "total": 0.6364308295264856,
+    "runtime": 6.5187087059021
+  },
+  {
+    "dataset": "batch_0.1",
+    "method": "Harmony",
+    "batch_correction": 0.7022867419764882,
+    "bio_conservation": 0.5706645011901855,
+    "total": 0.6233133975047066,
+    "runtime": 7.037006378173828
+  },
+  {
+    "dataset": "batch_0.1",
+    "method": "scVI",
+    "batch_correction": 0.7118350675958403,
+    "bio_conservation": 0.5782112121582031,
+    "total": 0.631660754333258,
+    "runtime": 46.378360986709595
+  },
+  {
+    "dataset": "overlap_0.3",
+    "method": "No Integration",
+    "batch_correction": 0.5345745330870771,
+    "bio_conservation": 0.5750473022460938,
+    "total": 0.5588581945824871,
+    "runtime": 5.845397710800171
+  },
+  {
+    "dataset": "overlap_0.3",
+    "method": "Harmony",
+    "batch_correction": 0.5128139922239533,
+    "bio_conservation": 0.5688089370727539,
+    "total": 0.5464109591332337,
+    "runtime": 6.496188640594482
+  },
+  {
+    "dataset": "overlap_0.3",
+    "method": "scVI",
+    "batch_correction": 0.5240526688446303,
+    "bio_conservation": 0.5756279945373535,
+    "total": 0.5549978642602642,
+    "runtime": 45.627827167510986
+  },
+  {
+    "dataset": "batch_0.2",
+    "method": "No Integration",
+    "batch_correction": 0.725313242677603,
+    "bio_conservation": 0.5771774768829345,
+    "total": 0.636431783200802,
+    "runtime": 6.467661142349243
+  },
+  {
+    "dataset": "batch_0.2",
+    "method": "Harmony",
+    "batch_correction": 0.7022858359858877,
+    "bio_conservation": 0.5706645488739014,
+    "total": 0.6233130637186959,
+    "runtime": 7.1798858642578125
+  },
+  {
+    "dataset": "batch_0.2",
+    "method": "scVI",
+    "batch_correction": 0.711834328498245,
+    "bio_conservation": 0.5782110691070557,
+    "total": 0.6316603728635315,
+    "runtime": 46.443556785583496
+  },
+  {
+    "dataset": "overlap_1.0",
+    "method": "No Integration",
+    "batch_correction": 0.7252709349182732,
+    "bio_conservation": 0.5774190425872803,
+    "total": 0.6365597995196774,
+    "runtime": 6.4537341594696045
+  },
+  {
+    "dataset": "overlap_1.0",
+    "method": "Harmony",
+    "batch_correction": 0.7022870042369252,
+    "bio_conservation": 0.5706645011901855,
+    "total": 0.6233135024088814,
+    "runtime": 7.061899900436401
+  },
+  {
+    "dataset": "overlap_1.0",
+    "method": "scVI",
+    "batch_correction": 0.7118340423959502,
+    "bio_conservation": 0.5782111167907715,
+    "total": 0.6316602870328429,
+    "runtime": 47.21694302558899
+  }
+]

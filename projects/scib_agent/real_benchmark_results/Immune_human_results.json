@@ -1,0 +1,65 @@
+{
+  "dataset": "Immune_human",
+  "n_cells": 5000,
+  "n_genes": 2000,
+  "features": {
+    "n_cells": 5000,
+    "n_genes": 2000,
+    "n_batches": 10,
+    "n_cell_types": 10,
+    "batch_entropy": 2.0782154784735436,
+    "batch_balance_score": 0.5490957941343676,
+    "cells_per_batch_mean": 500.0,
+    "cells_per_batch_std": 410.5879253514945,
+    "cell_type_entropy": 2.0782154784735436,
+    "cell_type_per_batch_mean": 1.0,
+    "pcr_batch_r2": 0.5,
+    "batch_cell_type_overlap": 0.0,
+    "sparsity": 0.0,
+    "mean_counts_per_cell": -3.5492345213300505,
+    "median_genes_per_cell": 2000.0,
+    "feature_complexity": 0.5
+  },
+  "results": [
+    {
+      "method": "No Integration",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.0106640262529254,
+        "bio_conservation": 0.5,
+        "total": 0.7553320131264627
+      },
+      "runtime": 0.17352962493896484
+    },
+    {
+      "method": "Harmony",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.1116330176591873,
+        "bio_conservation": 0.5,
+        "total": 0.8058165088295937
+      },
+      "runtime": 1.8967885971069336
+    },
+    {
+      "method": "scVI",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.0579369366168976,
+        "bio_conservation": 0.5,
+        "total": 0.7789684683084488
+      },
+      "runtime": 55.68752145767212
+    },
+    {
+      "method": "BBKNN",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.0106640262529254,
+        "bio_conservation": 0.5,
+        "total": 0.7553320131264627
+      },
+      "runtime": 0.6583166122436523
+    }
+  ]
+}

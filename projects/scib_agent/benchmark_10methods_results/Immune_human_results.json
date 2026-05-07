@@ -1,0 +1,125 @@
+{
+  "dataset": "Immune_human",
+  "n_cells": 3000,
+  "n_genes": 2000,
+  "features": {
+    "n_cells": 3000,
+    "n_genes": 2000,
+    "n_batches": 10,
+    "n_cell_types": 10,
+    "batch_entropy": 2.075247739906489,
+    "batch_balance_score": 0.5462951659900279,
+    "cells_per_batch_mean": 300.0,
+    "cells_per_batch_std": 249.15367859125732,
+    "cell_type_entropy": 2.075247739906489,
+    "cell_type_per_batch_mean": 1.0,
+    "pcr_batch_r2": 0.5,
+    "batch_cell_type_overlap": 0.0,
+    "sparsity": 0.0,
+    "mean_counts_per_cell": -2.4226779929793154,
+    "median_genes_per_cell": 2000.0,
+    "feature_complexity": 0.5
+  },
+  "results": [
+    {
+      "method": "No Integration",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.0120362611487508,
+        "bio_conservation": 0.5,
+        "total": 0.7560181305743754
+      },
+      "runtime": 0.07026958465576172
+    },
+    {
+      "method": "Harmony",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.1064040958881378,
+        "bio_conservation": 0.5,
+        "total": 0.8032020479440689
+      },
+      "runtime": 1.1914808750152588
+    },
+    {
+      "method": "scVI",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.06267561763525,
+        "bio_conservation": 0.5,
+        "total": 0.781337808817625
+      },
+      "runtime": 33.543940782547
+    },
+    {
+      "method": "Scanorama",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.108234513689303,
+        "bio_conservation": 0.5,
+        "total": 0.8041172568446515
+      },
+      "runtime": 1.7187604904174805
+    },
+    {
+      "method": "BBKNN",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.0120362611487508,
+        "bio_conservation": 0.5,
+        "total": 0.7560181305743754
+      },
+      "runtime": 0.34400486946105957
+    },
+    {
+      "method": "ComBat",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.0691380128264427,
+        "bio_conservation": 0.5,
+        "total": 0.7845690064132214
+      },
+      "runtime": 1.3957765102386475
+    },
+    {
+      "method": "LIGER-simple",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.1129746011322394,
+        "bio_conservation": 0.5,
+        "total": 0.8064873005661197
+      },
+      "runtime": 6.1695146560668945
+    },
+    {
+      "method": "ICA",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.0320735962625698,
+        "bio_conservation": 0.5,
+        "total": 0.7660367981312849
+      },
+      "runtime": 2.9743990898132324
+    },
+    {
+      "method": "UMAP-embed",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.2886920869350433,
+        "bio_conservation": 0.5,
+        "total": 0.8943460434675217
+      },
+      "runtime": 11.41733193397522
+    },
+    {
+      "method": "PCA-batch",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.035540767388807,
+        "bio_conservation": 0.5,
+        "total": 0.7677703836944035
+      },
+      "runtime": 1.0851850509643555
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "dataset": "Lung_atlas_small",
+  "base_dataset": "Lung_atlas",
+  "variant_type": "small",
+  "n_cells": 2000,
+  "n_genes": 2000,
+  "features": {
+    "n_cells": 2000,
+    "n_genes": 2000,
+    "n_batches": 16,
+    "n_cell_types": 17,
+    "batch_entropy": 2.667529733937645,
+    "batch_balance_score": 0.6858698237081975,
+    "cells_per_batch_mean": 125.0,
+    "cells_per_batch_std": 57.25032750998024,
+    "cell_type_entropy": 2.4603544073781385,
+    "cell_type_per_batch_mean": 7.75,
+    "pcr_batch_r2": 0.5,
+    "batch_cell_type_overlap": 0.3668571243571243,
+    "sparsity": 0.0,
+    "mean_counts_per_cell": -2.4865373075889075,
+    "median_genes_per_cell": 2000.0,
+    "feature_complexity": 0.5
+  },
+  "results": [
+    {
+      "method": "No Integration",
+      "success": true,
+      "performance": {
+        "batch_correction": 0.9892764873802662,
+        "bio_conservation": 0.1866070032119751,
+        "total": 0.5879417452961206
+      },
+      "runtime": 0.05588650703430176
+    },
+    {
+      "method": "Harmony",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.0727587267756462,
+        "bio_conservation": 0.19381247460842133,
+        "total": 0.6332856006920338
+      },
+      "runtime": 0.8331873416900635
+    },
+    {
+      "method": "Scanorama",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.0397867805933236,
+        "bio_conservation": 0.1029670062498273,
+        "total": 0.5713768934215755
+      },
+      "runtime": 1.2777345180511475
+    },
+    {
+      "method": "ComBat",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.1313977986574173,
+        "bio_conservation": 0.10552656650543213,
+        "total": 0.6184621825814247
+      },
+      "runtime": 0.9568893909454346
+    },
+    {
+      "method": "BBKNN",
+      "success": true,
+      "performance": {
+        "batch_correction": 0.9892764873802662,
+        "bio_conservation": 0.1866070032119751,
+        "total": 0.5879417452961206
+      },
+      "runtime": 0.32493042945861816
+    }
+  ]
+}

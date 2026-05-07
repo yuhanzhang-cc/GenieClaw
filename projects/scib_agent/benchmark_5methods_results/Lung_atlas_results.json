@@ -1,0 +1,75 @@
+{
+  "dataset": "Lung_atlas",
+  "n_cells": 3000,
+  "n_genes": 2000,
+  "features": {
+    "n_cells": 3000,
+    "n_genes": 2000,
+    "n_batches": 16,
+    "n_cell_types": 17,
+    "batch_entropy": 2.665253006815054,
+    "batch_balance_score": 0.68375313518962,
+    "cells_per_batch_mean": 187.5,
+    "cells_per_batch_std": 86.72177734956006,
+    "cell_type_entropy": 2.4537801096753595,
+    "cell_type_per_batch_mean": 8.6875,
+    "pcr_batch_r2": 0.5,
+    "batch_cell_type_overlap": 0.41419827857327857,
+    "sparsity": 0.0,
+    "mean_counts_per_cell": -2.935703936106137,
+    "median_genes_per_cell": 2000.0,
+    "feature_complexity": 0.5
+  },
+  "results": [
+    {
+      "method": "No Integration",
+      "success": true,
+      "performance": {
+        "batch_correction": 0.9935176614671946,
+        "bio_conservation": 0.19860176742076874,
+        "total": 0.5960597144439816
+      },
+      "runtime": 0.11391735076904297
+    },
+    {
+      "method": "Harmony",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.0739063248038292,
+        "bio_conservation": 0.2010072022676468,
+        "total": 0.637456763535738
+      },
+      "runtime": 1.7231273651123047
+    },
+    {
+      "method": "scVI",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.0433379784226418,
+        "bio_conservation": 0.17796403169631958,
+        "total": 0.6106510050594807
+      },
+      "runtime": 33.60857701301575
+    },
+    {
+      "method": "Scanorama",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.0418141984959026,
+        "bio_conservation": 0.10690900583163525,
+        "total": 0.574361602163769
+      },
+      "runtime": 1.9186210632324219
+    },
+    {
+      "method": "BBKNN",
+      "success": true,
+      "performance": {
+        "batch_correction": 0.9935176614671946,
+        "bio_conservation": 0.19860176742076874,
+        "total": 0.5960597144439816
+      },
+      "runtime": 0.5179920196533203
+    }
+  ]
+}

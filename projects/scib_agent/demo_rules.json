@@ -1,0 +1,27 @@
+{
+  "rules": [
+    {
+      "name": "\u5c0f\u6570\u636e\u96c6\u89c4\u5219",
+      "condition": "\u7ec6\u80de\u6570 < 3000",
+      "recommendation": "No Integration",
+      "confidence": 0.6373687821869964,
+      "support": 8,
+      "examples": [
+        "paul15_demo",
+        "paul15_demo",
+        "paul15_demo"
+      ]
+    }
+  ],
+  "n_experiences": 8,
+  "learning_history": [
+    {
+      "dataset": "paul15_demo",
+      "timestamp": "2026-04-27T15:30:40.231565",
+      "best_method": "No Integration",
+      "best_score": 0.6373684507851713,
+      "n_experiences": 8
+    }
+  ],
+  "export_time": "2026-04-27T15:30:40.232100"
+}

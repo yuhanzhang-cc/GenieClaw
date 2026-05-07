@@ -1,0 +1,77 @@
+{
+  "dataset": "Immune_human_small",
+  "base_dataset": "Immune_human",
+  "variant_type": "small",
+  "n_cells": 2000,
+  "n_genes": 2000,
+  "features": {
+    "n_cells": 2000,
+    "n_genes": 2000,
+    "n_batches": 10,
+    "n_cell_types": 10,
+    "batch_entropy": 2.087288856199282,
+    "batch_balance_score": 0.553795979442993,
+    "cells_per_batch_mean": 200.0,
+    "cells_per_batch_std": 161.14382809569014,
+    "cell_type_entropy": 2.087288856199282,
+    "cell_type_per_batch_mean": 1.0,
+    "pcr_batch_r2": 0.5,
+    "batch_cell_type_overlap": 0.0,
+    "sparsity": 0.0,
+    "mean_counts_per_cell": -2.0300909135093304,
+    "median_genes_per_cell": 2000.0,
+    "feature_complexity": 0.5
+  },
+  "results": [
+    {
+      "method": "No Integration",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.0151872532442212,
+        "bio_conservation": 0.5,
+        "total": 0.7575936266221106
+      },
+      "runtime": 0.03341794013977051
+    },
+    {
+      "method": "Harmony",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.1010814905166626,
+        "bio_conservation": 0.5,
+        "total": 0.8005407452583313
+      },
+      "runtime": 0.49918341636657715
+    },
+    {
+      "method": "Scanorama",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.1075049859600674,
+        "bio_conservation": 0.5,
+        "total": 0.8037524929800337
+      },
+      "runtime": 1.3039844036102295
+    },
+    {
+      "method": "ComBat",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.0707881525158882,
+        "bio_conservation": 0.5,
+        "total": 0.7853940762579441
+      },
+      "runtime": 1.0152232646942139
+    },
+    {
+      "method": "BBKNN",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.0151872532442212,
+        "bio_conservation": 0.5,
+        "total": 0.7575936266221106
+      },
+      "runtime": 0.22583389282226562
+    }
+  ]
+}

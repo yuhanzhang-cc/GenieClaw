@@ -1,0 +1,65 @@
+{
+  "dataset": "human_pancreas",
+  "n_cells": 5000,
+  "n_genes": 2000,
+  "features": {
+    "n_cells": 5000,
+    "n_genes": 2000,
+    "n_batches": 9,
+    "n_cell_types": 14,
+    "batch_entropy": 2.0917081629854923,
+    "batch_balance_score": 0.6721021815763164,
+    "cells_per_batch_mean": 555.5555555555555,
+    "cells_per_batch_std": 271.0383326722952,
+    "cell_type_entropy": 1.8296852038927347,
+    "cell_type_per_batch_mean": 10.333333333333334,
+    "pcr_batch_r2": 0.5,
+    "batch_cell_type_overlap": 0.6545426795426795,
+    "sparsity": 0.0,
+    "mean_counts_per_cell": -4.886768817901611,
+    "median_genes_per_cell": 2000.0,
+    "feature_complexity": 0.5
+  },
+  "results": [
+    {
+      "method": "No Integration",
+      "success": true,
+      "performance": {
+        "batch_correction": 0.9744571875780821,
+        "bio_conservation": 0.19209928810596466,
+        "total": 0.5832782378420234
+      },
+      "runtime": 0.31351518630981445
+    },
+    {
+      "method": "Harmony",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.1686098128557205,
+        "bio_conservation": 0.32927441596984863,
+        "total": 0.7489421144127846
+      },
+      "runtime": 2.297271728515625
+    },
+    {
+      "method": "scVI",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.0589866451919079,
+        "bio_conservation": 0.264151930809021,
+        "total": 0.6615692880004644
+      },
+      "runtime": 56.969032526016235
+    },
+    {
+      "method": "BBKNN",
+      "success": true,
+      "performance": {
+        "batch_correction": 0.9744571875780821,
+        "bio_conservation": 0.19209928810596466,
+        "total": 0.5832782378420234
+      },
+      "runtime": 1.3088257312774658
+    }
+  ]
+}

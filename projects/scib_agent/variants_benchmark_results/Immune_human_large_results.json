@@ -1,0 +1,77 @@
+{
+  "dataset": "Immune_human_large",
+  "base_dataset": "Immune_human",
+  "variant_type": "large",
+  "n_cells": 6000,
+  "n_genes": 2000,
+  "features": {
+    "n_cells": 6000,
+    "n_genes": 2000,
+    "n_batches": 10,
+    "n_cell_types": 10,
+    "batch_entropy": 2.085526616402683,
+    "batch_balance_score": 0.5536706864036829,
+    "cells_per_batch_mean": 600.0,
+    "cells_per_batch_std": 483.6766596716355,
+    "cell_type_entropy": 2.085526616402683,
+    "cell_type_per_batch_mean": 1.0,
+    "pcr_batch_r2": 0.5,
+    "batch_cell_type_overlap": 0.0,
+    "sparsity": 0.0,
+    "mean_counts_per_cell": -4.026095672312335,
+    "median_genes_per_cell": 2000.0,
+    "feature_complexity": 0.5
+  },
+  "results": [
+    {
+      "method": "No Integration",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.0077732633799314,
+        "bio_conservation": 0.5,
+        "total": 0.7538866316899657
+      },
+      "runtime": 0.23462271690368652
+    },
+    {
+      "method": "Harmony",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.1054184064269066,
+        "bio_conservation": 0.5,
+        "total": 0.8027092032134533
+      },
+      "runtime": 2.3101751804351807
+    },
+    {
+      "method": "Scanorama",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.0928887988479286,
+        "bio_conservation": 0.5,
+        "total": 0.7964443994239643
+      },
+      "runtime": 3.264899730682373
+    },
+    {
+      "method": "ComBat",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.0636102482676506,
+        "bio_conservation": 0.5,
+        "total": 0.7818051241338253
+      },
+      "runtime": 2.553022623062134
+    },
+    {
+      "method": "BBKNN",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.0077732633799314,
+        "bio_conservation": 0.5,
+        "total": 0.7538866316899657
+      },
+      "runtime": 0.9147608280181885
+    }
+  ]
+}

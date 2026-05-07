@@ -1,0 +1,33 @@
+🎯 训练可整合性预测模型
+======================================================================
+
+📊 加载了 30 条训练记录
+
+📈 特征矩阵: (30, 3)
+📈 目标矩阵: (30, 3)
+
+🤖 训练模型...
+
+✅ 交叉验证...
+  R² 分数: 0.927 (+/- 0.046)
+
+🔍 特征重要性:
+  batch_effect_strength: 0.000
+  celltype_overlap: 0.981
+  method_encoded: 0.019
+
+💾 模型已保存到: /home/cxsy2/.openclaw/workspace/projects/scib_agent/autonomous_run/integrability_predictor.pkl
+
+🧪 测试预测:
+
+  输入: batch_effect=0.0, overlap=1.0
+  预测: Batch=0.725, Bio=0.577, Total=0.636
+
+  输入: batch_effect=0.5, overlap=0.3
+  预测: Batch=0.524, Bio=0.576, Total=0.555
+
+======================================================================
+✅ 模型训练完成！
+======================================================================
+
+📝 发现摘要已保存到: /home/cxsy2/.openclaw/workspace/projects/scib_agent/autonomous_run/DISCOVERY_SUMMARY.md

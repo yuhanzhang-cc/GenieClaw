@@ -1,0 +1,95 @@
+{
+  "dataset": "human_pancreas",
+  "n_cells": 3000,
+  "n_genes": 2000,
+  "features": {
+    "n_cells": 3000,
+    "n_genes": 2000,
+    "n_batches": 9,
+    "n_cell_types": 14,
+    "batch_entropy": 2.0941857431487465,
+    "batch_balance_score": 0.674830917509027,
+    "cells_per_batch_mean": 333.3333333333333,
+    "cells_per_batch_std": 160.61755819336813,
+    "cell_type_entropy": 1.8277086151595552,
+    "cell_type_per_batch_mean": 10.0,
+    "pcr_batch_r2": 0.5,
+    "batch_cell_type_overlap": 0.6343636301969635,
+    "sparsity": 0.0,
+    "mean_counts_per_cell": -3.773447275161743,
+    "median_genes_per_cell": 2000.0,
+    "feature_complexity": 0.5
+  },
+  "results": [
+    {
+      "method": "No Integration",
+      "success": true,
+      "performance": {
+        "batch_correction": 0.9705469775944948,
+        "bio_conservation": 0.20352020859718323,
+        "total": 0.587033593095839
+      },
+      "runtime": 0.11877703666687012
+    },
+    {
+      "method": "Harmony",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.1532170921564102,
+        "bio_conservation": 0.34296777844429016,
+        "total": 0.7480924353003502
+      },
+      "runtime": 1.4381523132324219
+    },
+    {
+      "method": "scVI",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.0642135068774223,
+        "bio_conservation": 0.2659541368484497,
+        "total": 0.665083821862936
+      },
+      "runtime": 34.904829263687134
+    },
+    {
+      "method": "Scanorama",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.106431880949518,
+        "bio_conservation": 0.23500920672337466,
+        "total": 0.6707205438364463
+      },
+      "runtime": 1.8024775981903076
+    },
+    {
+      "method": "BBKNN",
+      "success": true,
+      "performance": {
+        "batch_correction": 0.9705469775944948,
+        "bio_conservation": 0.20352020859718323,
+        "total": 0.587033593095839
+      },
+      "runtime": 0.9313623905181885
+    },
+    {
+      "method": "ComBat",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.0899219065904617,
+        "bio_conservation": 0.22974970936775208,
+        "total": 0.6598358079791069
+      },
+      "runtime": 1.290740966796875
+    },
+    {
+      "method": "LIGER-simple",
+      "success": true,
+      "performance": {
+        "batch_correction": 1.2010004669427872,
+        "bio_conservation": -0.04134369269013405,
+        "total": 0.5798283871263266
+      },
+      "runtime": 2.747340679168701
+    }
+  ]
+}

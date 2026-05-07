@@ -1,0 +1,26 @@
+{
+  "result": {
+    "n_datasets": 10,
+    "dataset_names": [
+      "original",
+      "batch_0.1",
+      "batch_0.2",
+      "batch_0.3",
+      "batch_0.4",
+      "batch_0.5",
+      "overlap_0.3",
+      "overlap_0.5",
+      "overlap_0.7",
+      "overlap_1.0"
+    ],
+    "success": true
+  },
+  "evaluation": {
+    "experiment_id": "exp_1",
+    "success": false,
+    "findings": [],
+    "issues": [],
+    "next_actions": []
+  },
+  "timestamp": "2026-04-27T17:23:23.881983"
+}

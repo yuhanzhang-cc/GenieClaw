@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "dataset_name": "paul15_demo",
+    "features": {
+      "n_cells": 2730,
+      "n_genes": 3451,
+      "n_batches": 3,
+      "n_cell_types": 19,
+      "batch_entropy": 1.0986010281403913,
+      "batch_balance_score": 0.9942187788185846,
+      "cells_per_batch_mean": 910.0,
+      "cells_per_batch_std": 5.291502622129181,
+      "cell_type_entropy": 2.660815115768198,
+      "cell_type_per_batch_mean": 19.0,
+      "pcr_batch_r2": 0.07102000713348389,
+      "batch_cell_type_overlap": 1.0,
+      "sparsity": 0.37333957455661304,
+      "mean_counts_per_cell": 2382.585693359375,
+      "median_genes_per_cell": 2159.0,
+      "feature_complexity": 0.4286351203918457
+    },
+    "method": "No Integration",
+    "performance": {
+      "batch_correction": 0.6775751403230305,
+      "bio_conservation": 0.5734769821166992,
+      "total": 0.6151162453992317
+    },
+    "runtime_seconds": 37.14665699005127,
+    "timestamp": "2026-04-25T12:09:28.518744",
+    "version": "1.0",
+    "notes": ""
+  }
+]
