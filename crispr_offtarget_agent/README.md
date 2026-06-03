@@ -1,92 +1,105 @@
 # CRISPR Off-Target Risk Assessment Agent
 
-A minimal but extensible bioinformatics system for biologically informed CRISPR off-target risk assessment.
+A modular, extensible bioinformatics system for biologically informed CRISPR off-target risk assessment. Supports three scoring methods (CFD, MIT, SITE-seq) with a pluggable scanner → annotator → scorer pipeline.
 
 ## Purpose
 
-Given an sgRNA sequence and candidate off-target genomic coordinates, this system:
-1. Annotates each off-target site with genomic context (exon/intron/promoter/intergenic)
-2. Computes a transparent, biologically informed risk score
-3. Generates an interpretable natural-language report
+Given an sgRNA sequence and a reference genome, this system:
+1. Scans the genome for candidate off-target sites (Cas-OFFinder)
+2. Annotates each site with genomic context (exon/intron/promoter/intergenic)
+3. Scores each site using CFD (Doench 2016), MIT (Hsu 2013), or SITE-seq methods
+4. Generates an interpretable Markdown report with RNA stability analysis
 
 ## Key Design Principles
 
-- **Deterministic scoring**: All numerical risk calculations are performed by transparent Python code, not by LLM
-- **CFD-based scoring**: Implements position-specific mismatch weights from Doench et al. 2016
-- **LLM for interpretation only**: The language model generates human-readable summaries, never scores
-- **Modular architecture**: Clear separation between annotation, scoring, and interpretation
-- **CLI-first**: Designed for command-line usage and pipeline integration
-- **Offline-capable**: No runtime internet access required
+- **Deterministic scoring**: All risk calculations are transparent Python — no LLM scoring
+- **Three scoring methods**: CFD (product model), MIT (additive model), SITE-seq (chromatin-aware)
+- **LLM for interpretation only**: Language models generate summaries, never scores
+- **Modular architecture**: Scanner → Annotator → Scorer via Protocol interfaces
+- **CLI-first**: Designed for pipeline integration
+- **Offline-capable**: No runtime internet access (after genome download)
+
+## Architecture — Two Pipelines
+
+### New: `Orchestrator` (recommended)
+```
+┌──────────┐     ┌───────────┐     ┌──────────┐
+│ Scanner  │ ──→ │ Annotator │ ──→ │  Scorer  │ ──→ scored CSV + summary JSON
+│(Cas-OFF) │     │ (optional)│     │(CFD/MIT) │
+└──────────┘     └───────────┘     └──────────┘
+```
+Uses `src/orchestrator.py` + Protocol interfaces in `src/interfaces/`. Each module can be independently replaced.
+
+### Legacy: `Pipeline` (backward-compatible)
+```
+annotator → biological_risk_scorer → llm_interpreter → report
+```
+Uses `src/pipeline.py`. Still functional for quick annotation+risk runs. Prefer Orchestrator for new work.
 
 ## Project Structure
 
 ```
 crispr_offtarget_agent/
-├── README.md                    # This file
-├── requirements.txt             # Python dependencies
-├── .env.example                 # Example environment variables
-├── config/
-│   └── default.yaml            # Scoring weights and parameters
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── .env.example
+├── config/default.yaml           # Scoring weights
 ├── data/
-│   ├── raw/                    # Input data (off-target BED, annotations)
-│   └── processed/              # Intermediate outputs
-├── demo/                       # Synthetic demo data
+│   ├── raw/                      # Input BED, annotations
+│   ├── processed/
+│   └── genomes/                  # hg38.fa (run scripts/download_hg38.sh)
+├── demo/                         # Synthetic demo data
+├── scripts/
+│   └── download_hg38.sh          # Download reference genome
 ├── src/
-│   ├── main.py                 # CLI entry point
-│   ├── pipeline.py             # Pipeline orchestration
-│   ├── models/
-│   │   └── schema.py          # Data models
-│   ├── agents/
-│   │   ├── genomic_context_annotator.py   # Agent 1: BED annotation
-│   │   ├── biological_risk_scorer.py      # Agent 2: Risk scoring (CFD-based)
-│   │   └── llm_interpreter.py             # Agent 3: Report generation
+│   ├── main.py                   # CLI entry (legacy pipeline)
+│   ├── pipeline.py               # Legacy pipeline
+│   ├── orchestrator.py           # NEW: Scanner→Annotator→Scorer
+│   ├── report_generator.py       # NEW: Markdown report (5 sections)
+│   ├── rna_analyzer.py           # NEW: RNA secondary structure / G4
+│   ├── interfaces/               # NEW: Protocol definitions
+│   │   ├── scanner.py            #   ScannerProtocol
+│   │   ├── scorer.py             #   ScorerProtocol
+│   │   └── annotator.py          #   AnnotatorProtocol
+│   ├── scanner/                  # NEW: Genome scanners
+│   │   └── cas_offinder_scanner.py  # Cas-OFFinder wrapper
 │   ├── scoring/
-│   │   └── cfd_scorer.py      # CFD score calculator (Doench et al. 2016)
-│   ├── utils/
-│   │   ├── io.py              # File I/O utilities
-│   │   ├── bedtools.py        # Bedtools wrapper
-│   │   ├── genome.py          # Genome utilities
-│   │   ├── scoring.py         # Scoring utilities
-│   │   └── logging_utils.py   # Logging setup
-│   └── db/
-│       ├── gene_sets.py       # Gene importance database
-│       └── pathway_lookup.py  # Pathway importance database
+│   │   ├── cfd_scorer.py         # CFD (Doench 2016)
+│   │   ├── mit_scorer.py         # NEW: MIT/Hsu-Zhang (2013)
+│   │   └── site_seq_scorer.py    # NEW: SITE-seq chromatin-aware
+│   ├── agents/
+│   │   ├── genomic_context_annotator.py
+│   │   ├── biological_risk_scorer.py
+│   │   └── llm_interpreter.py
+│   ├── models/schema.py
+│   ├── utils/                    # I/O, bedtools, genome utilities
+│   └── db/                       # Gene sets, pathway lookup
 └── tests/
-    ├── test_scoring.py        # Risk score tests
-    └── test_pipeline.py       # End-to-end tests
-```
-
-## Dependencies
-
-### System Requirements
-- Python 3.10+
-- bedtools (must be installed and in PATH)
-
-### Python Packages
-```bash
-pip install -r requirements.txt
-```
-
-### Installing bedtools
-
-**Ubuntu/Debian:**
-```bash
-sudo apt-get install bedtools
-```
-
-**macOS:**
-```bash
-brew install bedtools
-```
-
-**Conda:**
-```bash
-conda install -c bioconda bedtools
+    ├── test_scoring.py
+    └── test_pipeline.py
 ```
 
 ## Quick Start
 
-### Run with Demo Data
+### 1. Install dependencies
+
+```bash
+pip install -r requirements.txt
+
+# System dependencies (for scanning):
+# conda install -c bioconda cas-offinder bedtools samtools
+# R + CRISPRseek: conda install -c bioconda r-crisprseek  (optional, for benchmark)
+```
+
+### 2. Download reference genome
+
+```bash
+bash scripts/download_hg38.sh
+# Downloads hg38.fa (~3 GB) to data/genomes/
+```
+
+### 3. Run with demo data (legacy pipeline)
 
 ```bash
 python -m src.main \
@@ -96,88 +109,111 @@ python -m src.main \
     --outdir results/demo_run
 ```
 
-### Outputs
+### 4. Run with Orchestrator (new pipeline)
 
-The pipeline produces:
-- `annotated_sites.csv` - Genomic context annotations
-- `scored_sites.csv` - Risk scores with component breakdown
-- `summary.txt` - Human-readable summary
-- `report.json` - Structured report for downstream tools
+```python
+from src.scanner.cas_offinder_scanner import CasOffinderScanner
+from src.scoring.cfd_scorer import CFDScorer
+from src.orchestrator import OffTargetPipeline
+
+scanner = CasOffinderScanner()
+scanner.set_genome("data/genomes")
+
+scorer = CFDScorer()
+
+pipeline = OffTargetPipeline(scanner=scanner, scorer=scorer)
+result = pipeline.run(sgRNA="GGGTGGGGGGAGTTTGCTCC")
+
+print(f"Found {result['n_sites_raw']} sites, scored {result['n_sites_scored']}")
+print(f"Results: {result['scored_csv']}")
+```
 
 ## Scoring Methods
 
-### CFD Scoring (Default, Recommended)
-
-The default scoring method uses **CFD (Cutting Frequency Determination)** scores based on Doench et al. 2016:
-
-```
-Risk Score = w_cfd × (1 - CFD_score) + w_region × region_score + 
-             w_gene × gene_importance + w_pathway × pathway_importance
-```
-
-**CFD Score Formula:**
-```
-CFD = product over all mismatches of (1 - position_weight × mismatch_type_weight)
-```
-
-- **Position weights**: Seed region (positions 10-20) weighted higher than PAM-distal region
-- **Mismatch type weights**: Transitions (A↔G, C↔T) penalized less than transversions
-- **Range**: 0.0 (no activity) to 1.0 (perfect match)
-
-**Reference:** Doench, J.G. et al. (2016). Optimized sgRNA design to maximize activity and minimize off-target effects of CRISPR-Cas9. *Nature Biotechnology* 34, 184-191.
-
-### Heuristic Scoring (Legacy)
-
-Original simple scoring based on mismatch count:
-```
-Risk Score = w_region × region_score + w_gene × gene_importance + 
-             w_pathway × pathway_importance + w_mismatch × (1 - mismatch_count/6)
-```
+| Method | Algorithm | Reference | Best For |
+|--------|-----------|-----------|----------|
+| **CFD** | Product of position×mismatch weights | Doench et al. 2016 | High specificity, GUIDE-seq prediction |
+| **MIT** | Sum of position-weighted penalties | Hsu et al. 2013 | High sensitivity, initial screening |
+| **SITE-seq** | CFD × chromatin accessibility | Cameron et al. 2017 | Biochemical assay filtering |
 
 ### Usage
 
 ```python
-from src.agents.biological_risk_scorer import BiologicalRiskScorer
+# CFD
+from src.scoring.cfd_scorer import CFDScorer
+cfd = CFDScorer()
+score = cfd.calculate_cfd_score_simple(guide_seq, off_target_seq)
 
-# CFD mode (recommended)
-scorer = BiologicalRiskScorer(scoring_mode="cfd")
+# MIT (Hsu-Zhang)
+from src.scoring.mit_scorer import MITScorer
+mit = MITScorer()
+score = mit.calculate_mit_score(guide_seq, off_target_seq)
 
-# Heuristic mode
-scorer = BiologicalRiskScorer(scoring_mode="heuristic")
+# SITE-seq (chromatin-aware)
+from src.scoring.site_seq_scorer import SITESeqScorer
+siteseq = SITESeqScorer()
+results = siteseq.score_sites(sites, guide_sequence)
+```
+
+### Method Comparison
+
+From our benchmark (VEGFA_site1, 172 chr6 sites):
+- MIT—CFD Spearman ρ = **-0.776** (methods rank sites very differently!)
+- MIT—MITScorer ρ = **+0.924** (high agreement)
+- Top-20 overlap between all three: only **1 site**
+- GUIDE-seq validation: CFD ρ = **0.992** (near-perfect cellular cleavage prediction)
+
+## RNA Stability Analysis
+
+```python
+from src.rna_analyzer import RNAStabilityAnalyzer
+rna = RNAStabilityAnalyzer()
+result = rna.analyze("GGGTGGGGGGAGTTTGCTCC")
+# result['risk_level']  → "low"/"medium"/"high"
+# result['risk_flags']  → ["High GC content...", "G4 detected..."]
+# result['mfe']         → minimum free energy
+```
+
+## Report Generation
+
+```python
+from src.report_generator import ReportGenerator
+rg = ReportGenerator(output_dir="output/final_report")
+report_md = rg.generate_report(sgRNA, scoring_df, annotation_df, rna_result)
+# → 5-section Markdown with tables, risk flags, gene impact analysis
 ```
 
 ## Configuration
 
-Edit `config/default.yaml` to customize:
-- Scoring weights (cfd, region, gene importance, pathway importance)
-- Region priority multipliers
-- LLM prompt templates
+Edit `config/default.yaml` to customize scoring weights, region priorities, etc.
 
-## Placeholders for Future Expansion
+## Extending
 
-The codebase includes intentional extension points:
+Add new scanners or scorers by implementing the Protocol interfaces:
 
-1. **External API Adapters**: `llm_interpreter.py` supports mock and real LLM clients
-2. **Database Connectors**: `db/gene_sets.py` and `db/pathway_lookup.py` use local dictionaries but can be extended to query external databases (Ensembl, KEGG, etc.)
-3. **Scoring Algorithms**: `biological_risk_scorer.py` is designed to support alternative scoring methods
+```python
+from src.interfaces.scorer import ScorerProtocol
+
+class MyScorer:
+    def score(self, bed_path: str) -> "pd.DataFrame":
+        ...
+    def get_name(self) -> str:
+        return "MyScorer"
+```
 
 ## Testing
 
 ```bash
-# Run all tests
-python -m pytest tests/
-
-# Run specific test
-python -m pytest tests/test_scoring.py -v
+python -m pytest tests/ -v
 ```
 
 ## References
 
-1. **CFD Score:** Doench, J.G., Fusi, N., Sullender, M. et al. Optimized sgRNA design to maximize activity and minimize off-target effects of CRISPR-Cas9. *Nature Biotechnology* 34, 184–191 (2016). https://doi.org/10.1038/nbt.3437
-
-2. **MIT Score:** Hsu, P.D., Scott, D.A., Weinstein, J.A. et al. DNA targeting specificity of RNA-guided Cas9 nucleases. *Nature Biotechnology* 31, 827–832 (2013). https://doi.org/10.1038/nbt.2647
-
-3. **GUIDE-seq:** Tsai, S.Q. et al. GUIDE-seq enables genome-wide profiling of off-target cleavage by CRISPR-Cas nucleases. *Nature Biotechnology* 33, 187–197 (2015).
+1. **CFD:** Doench, J.G. et al. Optimized sgRNA design… *Nature Biotechnology* 34, 184–191 (2016).
+2. **MIT:** Hsu, P.D. et al. DNA targeting specificity of RNA-guided Cas9 nucleases. *Nature Biotechnology* 31, 827–832 (2013).
+3. **SITE-seq:** Cameron, P. et al. Mapping the genomic landscape of CRISPR-Cas9 cleavage. *Nature Methods* 14, 600–606 (2017).
+4. **GUIDE-seq:** Tsai, S.Q. et al. GUIDE-seq enables genome-wide profiling… *Nature Biotechnology* 33, 187–197 (2015).
+5. **CIRCLE-seq:** Tsai, S.Q. et al. CIRCLE-seq: a highly sensitive in vitro screen… *Nature Methods* 14, 607–614 (2017).
 
 ## License
 

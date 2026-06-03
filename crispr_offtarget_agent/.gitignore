@@ -1,3 +1,4 @@
+# Python cache
 .pytest_cache/
 __pycache__/
 *.log
@@ -5,3 +6,22 @@ __pycache__/
 .DS_Store
 .env
 *.key
+
+# Large data files (reference genomes, etc.)
+data/genomes/
+data/raw/*.fa
+data/raw/*.fasta
+data/raw/*.gtf.gz
+
+# Runtime outputs — regenerate with pipeline
+output/
+!output/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Conda
+*.tar.bz2
